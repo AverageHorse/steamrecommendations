@@ -915,3 +915,4 @@
 ###### https://store.steampowered.com/app/2840000/Lumina_Veil/
 ###### https://store.steampowered.com/app/3484100/
 ###### https://store.steampowered.com/app/2684630/Endacopia/
+###### https://store.steampowered.com/app/4672030/Malignus/
