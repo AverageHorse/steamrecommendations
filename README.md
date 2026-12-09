@@ -918,3 +918,4 @@
 ###### https://store.steampowered.com/app/4672030/Malignus/
 ###### https://store.steampowered.com/app/4627110/Fell_Sell/
 ###### https://store.steampowered.com/app/4274730/Roguefort/
+###### https://store.steampowered.com/app/3810510/DERELIKT/
