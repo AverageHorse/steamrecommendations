@@ -926,4 +926,3 @@
 ###### https://store.steampowered.com/app/4018330/Lord_of_Undead/
 ###### https://store.steampowered.com/app/4562940/HOPE_01/
 ###### https://store.steampowered.com/app/2548880/Divine_Frequency/
-###### https://store.steampowered.com/app/812910/Zodiac_Legion/
