@@ -926,3 +926,7 @@
 ###### https://store.steampowered.com/app/4018330/Lord_of_Undead/
 ###### https://store.steampowered.com/app/4562940/HOPE_01/
 ###### https://store.steampowered.com/app/2548880/Divine_Frequency/
+###### https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/
+###### https://store.steampowered.com/app/5195200/Engagement
+###### https://store.steampowered.com/app/4576490/Casualties_Unknown
+###### 
