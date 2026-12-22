@@ -1,934 +1,894 @@
-###### https://store.steampowered.com/app/1646850/SpaceBourne_2/
-###### https://store.steampowered.com/app/1111930/Underspace/
-###### https://store.steampowered.com/app/1199030/Tainted_Grail_Conquest/
-###### https://store.steampowered.com/app/1730590/The_Entropy_Centre/
-###### https://store.steampowered.com/app/899770/Last_Epoch/
-###### https://store.steampowered.com/app/1458140/Pacific_Drive/
-###### https://store.steampowered.com/app/2739830/King_Arthur_Legion_IX/
-###### https://store.steampowered.com/app/2565550/Beyond_Hanwell/
-###### https://store.steampowered.com/app/1898300/ASKA/
-###### https://store.steampowered.com/app/1623730/Palworld/
-###### https://store.steampowered.com/app/2380050/Star_Trucker/
-###### https://store.steampowered.com/app/1671360/Ereban_Shadow_Legacy/
-###### https://store.steampowered.com/app/1887840/Another_Crabs_Treasure/
-###### https://store.steampowered.com/app/1417930/Lorns_Lure/
-###### https://store.steampowered.com/app/1622910/Still_Wakes_the_Deep/
-###### https://store.steampowered.com/app/620590/Ancestors_Legacy/
-###### https://store.steampowered.com/app/230070/The_Age_of_Decadence/
-###### https://store.steampowered.com/app/1000360/Hellish_Quart/
-###### https://store.steampowered.com/app/1594320/Captain_of_Industry/
-###### https://store.steampowered.com/app/2429240/Soulslinger_Envoy_of_Death/
-###### https://store.steampowered.com/app/648410/Colony_Ship_A_PostEarth_Role_Playing_Game/
-###### https://store.steampowered.com/app/2527660/The_Awakener_Forgotten_Oath/
-###### https://store.steampowered.com/app/1203620/Enshrouded/
-###### https://store.steampowered.com/app/1527950/Wartales/
-###### https://store.steampowered.com/app/835960/The_Talos_Principle_2/
-###### https://store.steampowered.com/app/1157390/King_Arthur_Knights_Tale/
-###### https://store.steampowered.com/app/597180/Old_World/
-###### https://store.steampowered.com/app/1357210/Galactic_Civilizations_IV/
-###### https://store.steampowered.com/app/986130/Shadows_of_Doubt/
-###### https://store.steampowered.com/app/870200/Juno_New_Origins/
-###### https://store.steampowered.com/app/2445990/Bloomtown_A_Different_Story/
-###### https://store.steampowered.com/app/1696440/_The_Matchless_KungFu/
-###### https://store.steampowered.com/app/1631470/Critter_Cove/
-###### https://store.steampowered.com/app/1700870/Clanfolk/
-###### https://store.steampowered.com/app/3170730/Slay_or_Fall/
-###### https://store.steampowered.com/app/865680/The_Eternal_Cylinder/
-###### https://store.steampowered.com/app/1330470/FIST_Forged_In_Shadow_Torch/
-###### https://store.steampowered.com/app/1627720/Lies_of_P/
-###### https://store.steampowered.com/app/1282100/REMNANT_II/
-###### https://store.steampowered.com/app/919360/Alaloth_Champions_of_The_Four_Kingdoms/
-###### https://store.steampowered.com/app/1361510/Teenage_Mutant_Ninja_Turtles_Shredders_Revenge/
-###### https://store.steampowered.com/app/1217060/Gunfire_Reborn/
-###### https://store.steampowered.com/app/1417930/Lorns_Lure/
-###### https://store.steampowered.com/app/1731070/Asterigos_Curse_of_the_Stars/
-###### https://store.steampowered.com/app/1156060/Railroads__Catacombs/
-###### https://store.steampowered.com/app/1159290/The_Bloodline/
-###### https://store.steampowered.com/app/1815230/Summum_Aeterna/
-###### https://store.steampowered.com/app/954870/Astrox_Imperium/
-###### https://store.steampowered.com/app/1172650/INDUSTRIA/
-###### https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/
-###### https://store.steampowered.com/app/1244090/Sea_of_Stars/
-###### https://store.steampowered.com/app/1474770/Strategic_Mind_Spirit_of_Liberty/
-###### https://store.steampowered.com/app/1587130/Blood_West/
-###### https://store.steampowered.com/app/1608230/Planet_of_Lana/
-###### https://store.steampowered.com/app/1783280/Ghostlore/
-###### https://store.steampowered.com/app/1683150/Railroader/
-###### https://store.steampowered.com/app/1181830/Urtuk_The_Desolation/
-###### https://store.steampowered.com/app/892970/Valheim/
-###### https://store.steampowered.com/app/1147560/Skul_The_Hero_Slayer/
-###### https://store.steampowered.com/app/2569170/Widow_in_the_Endless_Labyrinth/
-###### https://store.steampowered.com/app/1745510/Lunacid/
-###### https://store.steampowered.com/app/1893810/Solium_Infernum/
-###### https://store.steampowered.com/app/1336490/Against_the_Storm/
-###### https://store.steampowered.com/app/1283400/Steelrising/
-###### https://store.steampowered.com/app/867210/Songs_of_Conquest/
-###### https://store.steampowered.com/app/763890/Wildermyth/
-###### https://store.steampowered.com/app/1755340/Inner_Ashes/
-###### https://store.steampowered.com/app/2128270/Path_of_Achra/
-###### https://store.steampowered.com/app/548430/Deep_Rock_Galactic/
-###### https://store.steampowered.com/app/1176470/Terra_Invicta/
-###### https://store.steampowered.com/app/1426010/STASIS_BONE_TOTEM/
-###### https://store.steampowered.com/app/1857090/Norland/
-###### https://store.steampowered.com/app/1035660/Chromosome_Evil/
-###### https://store.steampowered.com/app/1601740/Corpse_Keeper/
-###### https://store.steampowered.com/app/1192440/The_Monster_Breeder/
-###### https://store.steampowered.com/app/1750770/Starcom_Unknown_Space/
-###### https://store.steampowered.com/app/1043810/Tactical_Breach_Wizards/
-###### https://store.steampowered.com/app/1036700/My_Beautiful_Paper_Smile/
-###### https://store.steampowered.com/app/727130/Between_the_Stars/
-###### https://store.steampowered.com/app/1430220/BIOMORPH/
-###### https://store.steampowered.com/app/1942280/Brotato/
-###### https://store.steampowered.com/app/2816570/The_Land_of_the_Magnates/
-###### https://store.steampowered.com/app/617480/Tower_of_Time/
-###### https://store.steampowered.com/app/1606340/Conquest_of_Elysium_5/
-###### https://store.steampowered.com/app/2244130/Ratopia/
-###### https://store.steampowered.com/app/1803400/Beneath_Oresa/
-###### https://store.steampowered.com/app/1638300/Solargene/
-###### https://store.steampowered.com/app/1755830/Astrea_SixSided_Oracles/
-###### https://store.steampowered.com/app/1484720/Dead_Estate/
-###### https://store.steampowered.com/app/1613670/Anglerfish/
-###### https://store.steampowered.com/app/2194530/YogSothoths_Yard/
-###### https://store.steampowered.com/app/917720/Gamedec__Definitive_Edition/
-###### https://store.steampowered.com/app/1519490/The_Doors_of_Trithius/
-###### https://store.steampowered.com/app/2123640/Hollowbody/
-###### https://store.steampowered.com/app/784150/Workers__Resources_Soviet_Republic/
-###### https://store.steampowered.com/app/932220/IMMURE/
-###### https://store.steampowered.com/app/1434950/HighFleet/
-###### https://store.steampowered.com/app/790850/Undead_Horde/
-###### https://store.steampowered.com/app/2065810/Undead_Horde_2_Necropolis/
-###### https://store.steampowered.com/app/1092790/Inscryption/
-###### https://store.steampowered.com/app/765810/Mars_Horizon/
-###### https://store.steampowered.com/app/1583230/High_On_Life/
-###### https://store.steampowered.com/app/811320/Jupiter_Hell/
-###### https://store.steampowered.com/app/1129580/Medieval_Dynasty/
-###### https://store.steampowered.com/app/553420/TUNIC/
-###### https://store.steampowered.com/app/2006140/Withering_Rooms/
-###### https://store.steampowered.com/app/1269640/Beacon_Pines/
-###### https://store.steampowered.com/app/1432050/Nobody_Saves_the_World/
-###### https://store.steampowered.com/app/722730/Cogmind/
-###### https://store.steampowered.com/app/1262460/Zompiercer/
-###### https://store.steampowered.com/app/2179850/Cobalt_Core/
-###### https://store.steampowered.com/app/813230/ANIMAL_WELL/
-###### https://store.steampowered.com/app/1038370/Trials_of_Fire/
-###### https://store.steampowered.com/app/733460/First_Feudal/
-###### https://store.steampowered.com/app/1055850/Inspector_Waffles/
-###### https://store.steampowered.com/app/1105670/The_Last_Spell/
-###### https://store.steampowered.com/app/941460/Death_Trash/
-###### https://store.steampowered.com/app/2399160/Soulash_2/
-###### https://store.steampowered.com/app/1067320/Pathogenesis_Overcome/
-###### https://store.steampowered.com/app/1036740/METAL_DOGS/
-###### https://store.steampowered.com/app/394310/Punch_Club/
-###### https://store.steampowered.com/app/1161590/Punch_Club_2_Fast_Forward/
-###### https://store.steampowered.com/app/526870/Satisfactory/
-###### https://store.steampowered.com/app/1127400/Mindustry/
-###### https://store.steampowered.com/app/736820/Knights_of_Honor_II_Sovereign/
-###### https://store.steampowered.com/app/1183800/Shardpunk/
-###### https://store.steampowered.com/app/2555430/TRADESMAN_Deal_to_Dealer/
-###### https://store.steampowered.com/app/1332760/Nienix_Cosmic_Warfare/
-###### https://store.steampowered.com/app/2088570/Tiny_Rogues/
-###### https://store.steampowered.com/app/1589120/Above_Snakes/
-###### https://store.steampowered.com/app/1270580/Mind_Over_Magic/
-###### https://store.steampowered.com/app/1478850/Vendir_Plague_of_Lies/
-###### https://store.steampowered.com/app/465490/Stellar_Tactics/
-###### https://store.steampowered.com/app/445220/Avorion/
-###### https://store.steampowered.com/app/1355090/RAILGRADE/
-###### https://store.steampowered.com/app/1717090/Into_the_Necrovale/
-###### https://store.steampowered.com/app/1158310/Crusader_Kings_III/
-###### https://store.steampowered.com/app/1256670/Library_Of_Ruina/
-###### https://store.steampowered.com/app/1437750/Stellar_Monarch_2/
-###### https://store.steampowered.com/app/1090100/Scorchlands/
-###### https://store.steampowered.com/app/1552080/Deepest_Chamber_Resurrection/
-###### https://store.steampowered.com/app/2345020/Bee_Island/
-###### https://store.steampowered.com/app/1970580/Backpack_Hero/
-###### https://store.steampowered.com/app/2059170/Quasimorph/
-###### https://store.steampowered.com/app/1599860/Vanaris_Tactics/
-###### https://store.steampowered.com/app/1542390/Monolith/
-###### https://store.steampowered.com/app/914710/Cat_Quest_II/
-###### https://store.steampowered.com/app/334310/Plebby_Quest_The_Crusades/
-###### https://store.steampowered.com/app/1694260/Moons_of_Ardan/
-###### https://store.steampowered.com/app/1233530/Knights_of_the_Chalice_2/
-###### https://store.steampowered.com/app/1316230/Force_of_Nature_2_Ghost_Keeper/
-###### https://store.steampowered.com/app/2197650/Ludus_Mortis/
-###### https://store.steampowered.com/app/1260590/Hadean_Tactics/
-###### https://store.steampowered.com/app/1486630/Intravenous/
-###### https://store.steampowered.com/app/785790/WHAT_THE_GOLF/
-###### https://store.steampowered.com/app/1477950/Lazy_Galaxy_2/
-###### https://store.steampowered.com/app/1734390/The_Pioneers_Surviving_Desolation/
-###### https://store.steampowered.com/app/1812300/Aquatico/
-###### https://store.steampowered.com/app/1114220/Gedonia/
-###### https://store.steampowered.com/app/1574580/Strange_Horticulture/
-###### https://store.steampowered.com/app/1477070/Depersonalization/
-###### https://store.steampowered.com/app/1644320/Railway_Empire_2/
-###### https://store.steampowered.com/app/1574870/USC_Counterforce/
-###### https://store.steampowered.com/app/879050/Drakkar_Crew/
-###### https://store.steampowered.com/app/1582650/Caravan_SandWitch/
-###### https://store.steampowered.com/app/953490/CARRION/
-###### https://store.steampowered.com/app/233860/Kenshi/
-###### https://store.steampowered.com/app/1115690/Yes_Your_Grace/
-###### https://store.steampowered.com/app/1416960/Everafter_Falls/
-###### https://store.steampowered.com/app/1185820/Hollow_Island/
-###### https://store.steampowered.com/app/1138660/CHernaya_Kniga/
-###### https://store.steampowered.com/app/1278540/_/
-###### https://store.steampowered.com/app/1963570/Cuisineer/
-###### https://store.steampowered.com/app/3018700/VENARI__Escape_Room_Adventure/
-###### https://store.steampowered.com/app/1277130/Deathbound/
-###### https://store.steampowered.com/app/1768780/Of_Blades__Tails/
-###### https://store.steampowered.com/app/598060/Slashers_Keep/
-###### https://store.steampowered.com/app/1319550/Power_of_Ten/
-###### https://store.steampowered.com/app/1108000/Children_of_Silentown/
-###### https://store.steampowered.com/app/1537910/Chaos_Galaxy_2/
-###### https://store.steampowered.com/app/1309820/Remains/
-###### https://store.steampowered.com/app/1229240/Chained_Echoes/
-###### https://store.steampowered.com/app/788630/Gaia_Beyond/
-###### https://store.steampowered.com/app/807120/Iratus_Lord_of_the_Dead/
-###### https://store.steampowered.com/app/568220/Lobotomy_Corporation__Monster_Management_Simulation/
-###### https://store.steampowered.com/app/3091390/Ashes_of_the_Union/
-###### https://store.steampowered.com/app/1949190/Necrosmith/
-###### https://store.steampowered.com/app/3054610/Iskatel_artefaktov/
-###### https://store.steampowered.com/app/1741640/Shadows_of_Forbidden_Gods/
-###### https://store.steampowered.com/app/1120400/Terra_Randoma/
-###### https://store.steampowered.com/app/2328750/My_Little_Universe/
-###### https://store.steampowered.com/app/1522280/Grim_Realms/
-###### https://store.steampowered.com/app/2379780/Balatro/
-###### https://store.steampowered.com/app/352720/The_Universim/
-###### https://store.steampowered.com/app/385380/Planet_Centauri/
-###### https://store.steampowered.com/app/1218210/Coromon/
-###### https://store.steampowered.com/app/1966900/20_Minutes_Till_Dawn/
-###### https://store.steampowered.com/app/2084000/Shogun_Showdown/
-###### https://store.steampowered.com/app/1637730/Crystal_Project/
-###### https://store.steampowered.com/app/1594940/Little_Witch_in_the_Woods/
-###### https://store.steampowered.com/app/1578650/Citizen_Sleeper/
-###### https://store.steampowered.com/app/1375900/Swarm_Grinder/
-###### https://store.steampowered.com/app/2440380/Megaloot/
-###### https://store.steampowered.com/app/2181610/Heretics_Fork/
-###### https://store.steampowered.com/app/1245560/Roots_of_Pacha/
-###### https://store.steampowered.com/app/1188930/Chrono_Ark/
-###### https://store.steampowered.com/app/1521070/The_Pegasus_Expedition/
-###### https://store.steampowered.com/app/490280/Realms_of_Magic/
-###### https://store.steampowered.com/app/1885110/Cryptmaster/
-###### https://store.steampowered.com/app/2097230/Turnip_Boy_Robs_a_Bank/
-###### https://store.steampowered.com/app/677340/The_Colonists/
-###### https://store.steampowered.com/app/949480/BROK_the_InvestiGator/
-###### https://store.steampowered.com/app/1565680/The_Dark_Prophecy/
-###### https://store.steampowered.com/app/2187290/Wall_World/
-###### https://store.steampowered.com/app/375480/Chronicon/
-###### https://store.steampowered.com/app/2218750/Halls_of_Torment/
-###### https://store.steampowered.com/app/2342950/God_Of_Weapons/
-###### https://store.steampowered.com/app/1170230/Below_the_Stone/
-###### https://store.steampowered.com/app/2579270/Satellite_Odyssey_Prologue/
-###### https://store.steampowered.com/app/446020/Jalopy/
-###### https://store.steampowered.com/app/609320/FAR_Lone_Sails/
-###### https://store.steampowered.com/app/1550510/Creepy_Tale_2/
-###### https://store.steampowered.com/app/1121640/The_Wandering_Village/
-###### https://store.steampowered.com/app/1554220/Paleon/
-###### https://store.steampowered.com/app/562860/Ion_Fury/
-###### https://store.steampowered.com/app/451780/Trillion_God_of_Destruction/
-###### https://store.steampowered.com/app/1002300/Fear__Hunger/
-###### https://store.steampowered.com/app/2171440/Fear__Hunger_2_Termina/
-###### https://store.steampowered.com/app/502720/Star_Explorers/
-###### https://store.steampowered.com/app/743130/MewnBase/
-###### https://store.steampowered.com/app/1668690/Alina_of_the_Arena/
-###### https://store.steampowered.com/app/2334730/Death_Must_Die/
-###### https://store.steampowered.com/app/704640/Evolution_of_Ages_Settlements/
-###### https://store.steampowered.com/app/1724770/Castle_Of_Alchemists/
-###### https://store.steampowered.com/app/591370/Production_Line__Car_factory_simulation/
-###### https://store.steampowered.com/app/1124180/Rail_Route/
-###### https://store.steampowered.com/app/1009560/The_Tenants/
-###### https://store.steampowered.com/app/1820470/The_Wratchs_Den/
-###### https://store.steampowered.com/app/3139620/_/
-###### https://store.steampowered.com/app/1577620/The_Signal_State/
-###### https://store.steampowered.com/app/659540/Warsim_The_Realm_of_Aslona/
-###### https://store.steampowered.com/app/1674920/Sovereign_Syndicate/
-###### https://store.steampowered.com/app/1497440/COCOON/
-###### https://store.steampowered.com/app/1599330/Wildmender/
-###### https://store.steampowered.com/app/687800/Heads_Will_Roll_Reforged/
-###### https://store.steampowered.com/app/1281490/The_Night_is_Grey/
-###### https://store.steampowered.com/app/1020730/Dark_Bestiary/
-###### https://store.steampowered.com/app/1112930/Dredgers/
-###### https://store.steampowered.com/app/747200/Keplerth/
-###### https://store.steampowered.com/app/1325040/Keylocker__Turn_Based_Cyberpunk_Action/
-###### https://store.steampowered.com/app/1811990/Wildfrost/
-###### https://store.steampowered.com/app/619150/while_True_learn/
-###### https://store.steampowered.com/app/1271280/Rift_Wizard/
-###### https://store.steampowered.com/app/1168880/MOLEKSYNTEZ/
-###### https://store.steampowered.com/app/809440/Protolife/
-###### https://store.steampowered.com/app/1822550/Microcivilization/
-###### https://store.steampowered.com/app/1734320/Brutal_Orchestra/
-###### https://store.steampowered.com/app/891370/The_Last_Hex/
-###### https://store.steampowered.com/app/1464220/Netherguild/
-###### https://store.steampowered.com/app/1155970/Roadwarden/
-###### https://store.steampowered.com/app/867490/Remyadry/
-###### https://store.steampowered.com/app/2019810/Boxes_Lost_Fragments/
-###### https://store.steampowered.com/app/1210320/Potion_Craft_Alchemist_Simulator/
-###### https://store.steampowered.com/app/1267910/Melvor_Idle/
-###### https://store.steampowered.com/app/1162700/Midnight_Protocol/
-###### https://store.steampowered.com/app/1536980/Glass_Masquerade_3_Honeylines/
-###### https://store.steampowered.com/app/1769320/Athanasy/
-###### https://store.steampowered.com/app/537000/Nelo/
-###### https://store.steampowered.com/app/2840250/ZERO_PROTOCOL/
-###### https://store.steampowered.com/app/1550180/9th_Dawn_Remake/
-###### https://store.steampowered.com/app/1186640/Pumpkin_Jack/
-###### https://store.steampowered.com/app/768200/Smalland_Survive_the_Wilds/
-###### https://store.steampowered.com/app/2118810/Breachway/
-###### https://store.steampowered.com/app/214970/Intrusion_2/
-###### https://store.steampowered.com/app/1594320/Captain_of_Industry/
-###### https://store.steampowered.com/app/2941660/Archean/
-###### https://store.steampowered.com/app/1086620/Selfloss/
-###### https://store.steampowered.com/app/1597310/Airship_Kingdoms_Adrift/
-###### https://store.steampowered.com/app/1772530/Toy_Tactics/
-###### https://store.steampowered.com/app/1422440/Cataclismo/
-###### https://store.steampowered.com/app/1494560/Rogue_Voltage/
-###### https://store.steampowered.com/app/201010/Geneforge_5_Overthrow/
-###### https://store.steampowered.com/app/1674820/TFC_The_Fertile_Crescent/
-###### https://store.steampowered.com/app/2400510/Dungeons__Degenerate_Gamblers/
-###### https://store.steampowered.com/app/1578160/Bots_Are_Stupid/
-###### https://store.steampowered.com/app/1356810/Hexarchy/
-###### https://store.steampowered.com/app/1681840/Abalon_Roguelike_Tactics_CCG/
-###### https://store.steampowered.com/app/951670/Precipice/
-###### https://store.steampowered.com/app/1072150/Hedon_Bloodrite/
-###### https://store.steampowered.com/app/393380/Squad/
-###### https://store.steampowered.com/app/2228280/MEMORIAPOLIS/
-###### https://store.steampowered.com/app/1240590/Sir_Whoopass_Immortal_Death/
-###### https://store.steampowered.com/app/1836730/Echo_Point_Nova/
-###### https://store.steampowered.com/app/464060/RUINER/
-###### https://store.steampowered.com/app/2296550/Axon_TD_Uprising__Tower_Defense/
-###### https://store.steampowered.com/app/2646460/Soulmask/
-###### https://store.steampowered.com/app/887570/NEBULOUS_Fleet_Command/
-###### https://store.steampowered.com/app/1898610/Hands_of_Necromancy/
-###### https://store.steampowered.com/app/2706450/Hands_of_Necromancy_II/
-###### https://store.steampowered.com/app/1366540/Dyson_Sphere_Program/
-###### https://store.steampowered.com/app/2015240/Dwarven_Realms/
-###### https://store.steampowered.com/app/2179860/Prison_City/
-###### https://store.steampowered.com/app/2068280/Nordic_Ashes_Survivors_of_Ragnarok/
-###### https://store.steampowered.com/app/2693930/Dice__Fold/
-###### https://store.steampowered.com/app/323220/Vagante/
-###### https://store.steampowered.com/app/2198070/Cardboard_Town/
-###### https://store.steampowered.com/app/2475490/Mouthwashing/
-###### https://store.steampowered.com/app/2920570/Dale__Dawson_Stationery_Supplies/
-###### https://store.steampowered.com/app/2597080/Realm_of_Ink/
-###### https://store.steampowered.com/app/2828860/The_Forever_Winter/
-###### https://store.steampowered.com/app/1426210/It_Takes_Two/
-###### https://store.steampowered.com/app/592480/Knights_And_Bikes/
-###### https://store.steampowered.com/app/673750/Super_Bunny_Man/
-###### https://store.steampowered.com/app/269670/BADLAND_Game_of_the_Year_Edition/
-###### https://store.steampowered.com/app/416600/Full_Metal_Furies/
-###### https://store.steampowered.com/app/1280930/Astral_Ascent/
-###### https://store.steampowered.com/app/295790/Never_Alone_Kisima_Ingitchuna/
-###### https://store.steampowered.com/app/504920/39_Days_to_Mars/
-###### https://store.steampowered.com/app/215510/Rocketbirds_Hardboiled_Chicken/
-###### https://store.steampowered.com/app/347160/Steredenn_Binary_Stars/
-###### https://store.steampowered.com/app/692850/Bloodstained_Ritual_of_the_Night/
-###### https://store.steampowered.com/app/2904000/The_Spell_Brigade/
-###### https://store.steampowered.com/app/2067920/Rogue__Genesia/
-###### https://store.steampowered.com/app/1894720/Motordoom/
-###### https://store.steampowered.com/app/2140100/Whisker_Squadron_Survivor/
-###### https://store.steampowered.com/app/337320/Paint_the_Town_Red/
-###### https://store.steampowered.com/app/595140/Immortal_Redneck/
-###### https://store.steampowered.com/app/512900/Streets_of_Rogue/
-###### https://store.steampowered.com/app/527230/For_The_King/
-###### https://store.steampowered.com/app/1676840/For_The_King_II/
-###### https://store.steampowered.com/app/386560/Psycho_Starship_Rampage/
-###### https://store.steampowered.com/app/1983260/Dungeons_of_Hinterberg/
-###### https://store.steampowered.com/app/979690/The_Ascent/
-###### https://store.steampowered.com/app/368340/CrossCode/
-###### https://store.steampowered.com/app/647960/Rusted_Warfare__RTS/
-###### https://store.steampowered.com/app/440540/Ara_Fell_Enhanced_Edition/
-###### https://store.steampowered.com/app/1157740/Iron_Meat/
-###### https://store.steampowered.com/app/2109270/Preserve/
-###### https://store.steampowered.com/app/2295610/Abathor/
-###### https://store.steampowered.com/app/2400770/Dungeon_Tycoon/
-###### https://store.steampowered.com/app/1069160/SKALD_Against_the_Black_Priory/
-###### https://store.steampowered.com/app/2280060/Tenebris_Terra_Incognita/
-###### https://store.steampowered.com/app/651670/Star_Renegades/
-###### https://store.steampowered.com/app/1608590/Thyria/
-###### https://store.steampowered.com/app/2061430/Oxygen/
-###### https://store.steampowered.com/app/2683150/Ale__Tale_Tavern/
-###### https://store.steampowered.com/app/432350/Epic_Battle_Fantasy_5/
-###### https://store.steampowered.com/app/2299900/Felvidek/
-###### https://store.steampowered.com/app/1939160/Shadows_Over_Loathing/
-###### https://store.steampowered.com/app/2915460/OneShot_World_Machine_Edition/
-###### https://store.steampowered.com/app/699170/Fell_Seal_Arbiters_Mark/
-###### https://store.steampowered.com/app/898890/Endling__Extinction_is_Forever/
-###### https://store.steampowered.com/app/421170/Indivisible/
-###### https://store.steampowered.com/app/3000030/Gaiadon_Eternal_Quest/
-###### https://store.steampowered.com/app/1159090/Zoria_Age_of_Shattering/
-###### https://store.steampowered.com/app/2834320/Exographer/
-###### https://store.steampowered.com/app/1435970/Anomalous/
-###### https://store.steampowered.com/app/2694420/RYCZAR_BEZDNY/
-###### https://store.steampowered.com/app/3107880/Gnomes_and_Knights/
-###### https://store.steampowered.com/app/3097560/Liars_Bar/
-###### https://store.steampowered.com/app/3107330/Nodebuster/
-###### https://store.steampowered.com/app/2738940/Voids_Vigil/
-###### https://store.steampowered.com/app/2425580/Ex_Vitro/
-###### https://store.steampowered.com/app/1378290/The_Citadel/
-###### https://store.steampowered.com/app/2878420/Old_Market_Simulator/
-###### https://store.steampowered.com/app/1069190/Flight_Of_Nova/
-###### https://store.steampowered.com/app/1054340/Logic_World/
-###### https://store.steampowered.com/app/2162800/shapez_2/
-###### https://store.steampowered.com/app/2198070/Cardboard_Town/
-###### https://store.steampowered.com/app/2347280/Usurper/
-###### https://store.steampowered.com/app/2311990/Rack_and_Slay/
-###### https://store.steampowered.com/app/1290750/Crawl_Tactics/
-###### https://store.steampowered.com/app/2216660/Mortal_Glory_2/
-###### https://store.steampowered.com/app/606150/Moonlighter/
-###### https://store.steampowered.com/app/2304440/Creatures_of_Ava/
-###### https://store.steampowered.com/app/1573100/Subterrain_Mines_of_Titan/
-###### https://store.steampowered.com/app/2103140/magicheskoe_remeslo_Magicraft/
-###### https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option/
-###### https://store.steampowered.com/app/2512930/Guardians_of_the_Sanctree/
-###### https://store.steampowered.com/app/1700270/Lucky_Tower_Ultimate/
-###### https://store.steampowered.com/app/1956040/Kingdom_Eighties/
-###### https://store.steampowered.com/app/2852980/Necroking/
-###### https://store.steampowered.com/app/1585440/They_Always_Run/
-###### https://store.steampowered.com/app/1306630/Lost_Ruins/
-###### https://store.steampowered.com/app/1045720/The_Coma_2_Vicious_Sisters/
-###### https://store.steampowered.com/app/997030/Earth_Atlantis/
-###### https://store.steampowered.com/app/600130/Valfaris/
-###### https://store.steampowered.com/app/1585180/Drova__Forsaken_Kin/
-###### https://store.steampowered.com/app/434520/Simutrans/
-###### https://store.steampowered.com/app/2879990/Guild_Master/
-###### https://store.steampowered.com/app/2705230/_/
-###### https://store.steampowered.com/app/2603020/Citadelum/
-###### https://store.steampowered.com/app/2971360/Metal_Queen_Dungeon/
-###### https://store.steampowered.com/app/1814010/Stuck_In_Time/
-###### https://store.steampowered.com/app/1733170/Killing_Time_Resurrected/
-###### https://store.steampowered.com/app/2299900/Felvidek/
-###### https://store.steampowered.com/app/1415220/Its_Only_Money/
-###### https://store.steampowered.com/app/2571500/Speedollama/
-###### https://store.steampowered.com/app/2772750/Age_of_History_3/
-###### https://store.steampowered.com/app/2217000/Rivals_of_Aether_II/
-###### https://store.steampowered.com/app/2213120/While_We_Wait_Here/
-###### https://store.steampowered.com/app/1716310/Awaken__Astral_Blade/
-###### https://store.steampowered.com/app/1807810/The_Axis_Unseen/
-###### https://store.steampowered.com/app/2807150/Worshippers_of_Cthulhu/
-###### https://store.steampowered.com/app/2014550/Voidwrought/
-###### https://store.steampowered.com/app/2467810/Orebound/
-###### https://store.steampowered.com/app/1510470/PRIM/
-###### https://store.steampowered.com/app/1189290/The_Black_Grimoire_Cursebreaker/
-###### https://store.steampowered.com/app/1493640/Banishers_Ghosts_of_New_Eden/
-###### https://store.steampowered.com/app/2272250/Forgive_Me_Father_2/
-###### https://store.steampowered.com/app/2229940/REDACTED/
-###### https://store.steampowered.com/app/3243190/Psychopomp_GOLD/
-###### https://store.steampowered.com/app/570950/Devilated/
-###### https://store.steampowered.com/app/2535440/Shadows_of_the_Damned_Hella_Remastered/
-###### https://store.steampowered.com/app/2782610/Bad_2_Bad_Apocalypse/
-###### https://store.steampowered.com/app/2103140/Magicraft/
-###### https://store.steampowered.com/app/2272900/Mirthwood/
-###### https://store.steampowered.com/app/2943280/Dustland_Delivery/
-###### https://store.steampowered.com/app/2631250/Slitterhead/
-###### https://store.steampowered.com/app/2793710/Dollmare/
-###### https://store.steampowered.com/app/2312520/Everholm/
-###### https://store.steampowered.com/app/2747780/Dishwashing_Simulator/
-###### https://store.steampowered.com/app/2254890/The_Killing_Antidote/
-###### https://store.steampowered.com/app/2658470/Is_this_Game_Trying_to_Kill_Me/
-###### https://store.steampowered.com/app/2195410/Songs_of_Silence/
-###### https://store.steampowered.com/app/2716400/The_Rise_of_the_Golden_Idol/
-###### https://store.steampowered.com/app/1658040/I_Am_Future_Cozy_Apocalypse_Survival/
-###### https://store.steampowered.com/app/1586860/Bonesaw/
-###### https://store.steampowered.com/app/957660/Catizens/
-###### https://store.steampowered.com/app/2147380/Silence_of_the_Siren/
-###### https://store.steampowered.com/app/2742840/Saturn/
-###### https://store.steampowered.com/app/1481170/ZEPHON/
-###### https://store.steampowered.com/app/3177970/Bioweaver/
-###### https://store.steampowered.com/app/2580020/THRESHOLD/
-###### https://store.steampowered.com/app/3188550/Trainee_Death_Simulator/
-###### https://store.steampowered.com/app/2408820/Luma_Island/
-###### https://store.steampowered.com/app/2647680/ICBM_Escalation/
-###### https://store.steampowered.com/app/2790000/Sin_Slayers_Reign_of_The_8th/
-###### https://store.steampowered.com/app/1403740/Space_Architect/
-###### https://store.steampowered.com/app/2909110/Nuclear_Nightmare/
-###### https://store.steampowered.com/app/2356780/Dungeon_Clawler/
-###### https://store.steampowered.com/app/3243190/Psychopomp_GOLD/
-###### https://store.steampowered.com/app/2228280/MEMORIAPOLIS/
-###### https://store.steampowered.com/app/2015270/Rotwood/
-###### https://store.steampowered.com/app/1887400/ANTONBLAST/
-###### https://store.steampowered.com/app/2602030/Entropy_Survivors/
-###### https://store.steampowered.com/app/2969160/CHUXIE/
-----------------------------------------------------
-###### https://store.steampowered.com/app/2353250/Astrometica/
-###### https://store.steampowered.com/app/1022980/Ostranauts/
-###### https://store.steampowered.com/app/2463620/Connection_The_Nightmare_Within/
-###### https://store.steampowered.com/app/2521380/Legacy_of_Kain_Soul_Reaver_12_Remastered/
-###### https://store.steampowered.com/app/1975580/Wild_Woods/
-###### https://store.steampowered.com/app/2257010/Creeper_World_IXE/
-###### https://store.steampowered.com/app/1395030/Kathy_Rain_Directors_Cut/
-###### https://store.steampowered.com/app/894940/Littlewood/
-###### https://store.steampowered.com/app/1740680/Voodoo_Detective/
-###### https://store.steampowered.com/app/2828860/The_Forever_Winter/
-###### https://store.steampowered.com/app/2503950/ION_Shift/
-###### https://store.steampowered.com/app/2124120/SULFUR/
-###### https://store.steampowered.com/app/2464530/VOIN/
-###### https://store.steampowered.com/app/2394650/Crypt_Custodian/
-###### https://store.steampowered.com/app/1978590/Anger_Foot/
-###### https://store.steampowered.com/app/3307980/UNPUNISHED/
-###### https://store.steampowered.com/app/2135150/Elin/
-###### https://store.steampowered.com/app/1079230/Himno__The_Silent_Melody/
-###### https://store.steampowered.com/app/2527500/MiSide/
-###### https://store.steampowered.com/app/1465470/The_Crust/
-###### https://store.steampowered.com/app/3292480/Ignited_Entry/
-###### https://store.steampowered.com/app/1390190/APICO/
-###### https://store.steampowered.com/app/1779200/Thrive/
-###### https://store.steampowered.com/app/2701060/Glubokoe_Otchayanie_3/
-###### https://store.steampowered.com/app/1270620/Project_Chemistry/
-###### https://store.steampowered.com/app/2570210/Eden_Crafters/
-###### https://store.steampowered.com/app/551770/ECHO/
-###### https://store.steampowered.com/app/2389570/Sniper_Killer/
-###### https://store.steampowered.com/app/2831060/Moving_Houses/
-###### https://store.steampowered.com/app/2286390/Tunnet/
-###### https://store.steampowered.com/app/2103510/Pesn_Kopya/
-###### https://store.steampowered.com/app/2737300/Parking_Garage_Rally_Circuit/
-###### https://store.steampowered.com/app/2882440/DEVIL_BLADE_REBOOT/
-###### https://store.steampowered.com/app/1634860/Minishoot_Adventures/
-###### https://store.steampowered.com/app/2435090/Talented/
-###### https://store.steampowered.com/app/1125390/Atrio_The_Dark_Wild/
-###### https://store.steampowered.com/app/3371240/Beyond_Citadel/
-###### https://store.steampowered.com/app/1592280/Selaco/
-###### https://store.steampowered.com/app/1546440/Lycanthorn_II__Rain_of_Beasts/
-###### https://store.steampowered.com/app/1335530/Alisa/
-###### https://store.steampowered.com/app/1785940/COVEN/
-###### https://store.steampowered.com/app/2532430/Supernormal/
-###### https://store.steampowered.com/app/1830970/The_Last_Flame/
-###### https://store.steampowered.com/app/3074110/The_Rangers_In_The_South/
-###### https://store.steampowered.com/app/3292260/Amenti/
-###### https://store.steampowered.com/app/1668290/Dungeons_of_Aether/
-###### https://store.steampowered.com/app/1107320/OUTBRK/
-###### https://store.steampowered.com/app/1481170/ZEPHON/
-###### https://store.steampowered.com/app/2854740/Nunholy/
-###### https://store.steampowered.com/app/2695490/Age_of_Water/
-###### https://store.steampowered.com/app/2259260/Tyrants_Realm/
-###### https://store.steampowered.com/app/2671230/BLADE_CHIMERA/
-###### https://store.steampowered.com/app/572220/MageQuit/
-###### https://store.steampowered.com/app/1419850/Saleblazers/
-###### https://store.steampowered.com/app/3068580/Divine_Dynamo_Flamefrit/
-###### https://store.steampowered.com/app/2730540/CardenCiel/
-###### https://store.steampowered.com/app/3179860/Pairs__Perils/
-###### https://store.steampowered.com/app/2378910/Settlements_Rising/
-###### https://store.steampowered.com/app/1113030/Stellar_Warfare/
-###### https://store.steampowered.com/app/2607060/From_Glory_To_Goo/
-###### https://store.steampowered.com/app/1332340/DISORDER/
-###### https://store.steampowered.com/app/2186360/IDUN/
-###### https://store.steampowered.com/app/1230530/Atlas_Fallen_Reign_Of_Sand/
-###### https://store.steampowered.com/app/2725260/ENDER_MAGNOLIA_Bloom_in_the_Mist/
-###### https://store.steampowered.com/app/1592280/Selaco/
-###### https://store.steampowered.com/app/1588090/Rally_Mechanic_Simulator/
-###### https://store.steampowered.com/app/1819460/Mika_and_The_Witchs_Mountain/
-###### https://store.steampowered.com/app/2858150/Airships_Lost_Flotilla/
-###### https://store.steampowered.com/app/1671590/Paladins_Oath/
-###### https://store.steampowered.com/app/370020/Templar_Battleforce/
-###### https://store.steampowered.com/app/2658640/Oasis_Mission_Colony_Sim/
-###### https://store.steampowered.com/app/2666510/Rustys_Retirement/
-###### https://store.steampowered.com/app/300570/Infinifactory/
-###### https://store.steampowered.com/app/1614550/Astro_Colony/
-###### https://store.steampowered.com/app/2707490/Tower_Factory/
-###### https://store.steampowered.com/app/1471700/Minicology/
-###### https://store.steampowered.com/app/1383150/Final_Factory/
-###### https://store.steampowered.com/app/1960480/AutoForge/
-###### https://store.steampowered.com/app/3044100/Bat_to_the_Heavens/
-###### https://store.steampowered.com/app/1937500/Lets_School/
-###### https://store.steampowered.com/app/1849790/Uncle_Chops_Rocket_Shop/
-###### https://store.steampowered.com/app/1137350/Filament/
-###### https://store.steampowered.com/app/2198510/New_Cycle/
-###### https://store.steampowered.com/app/1025600/Battle_Realms_Zen_Edition/
-###### https://store.steampowered.com/app/1843730/Last_Group_Out/
-###### https://store.steampowered.com/app/1681060/Exogate_Initiative/
-###### https://store.steampowered.com/app/1309710/The_Stone_of_Madness/
-###### https://store.steampowered.com/app/252190/Defenders_Quest_2_Mists_of_Ruin/
-###### https://store.steampowered.com/app/1656930/Coridden/
-###### https://store.steampowered.com/app/1150090/Learning_Factory/
-###### https://store.steampowered.com/app/2442460/Citizen_Sleeper_2_Starward_Vector/
-###### https://store.steampowered.com/app/3108510/FlyKnight/
-###### https://store.steampowered.com/app/1729140/Hired_2_Die/
-###### https://store.steampowered.com/app/2438260/Tiny_Kingdom/
-###### https://store.steampowered.com/app/2343930/Eyes_of_War/
-###### https://store.steampowered.com/app/2463620/Connection_The_Nightmare_Within/
-###### https://store.steampowered.com/app/2259260/Tyrants_Realm/
-###### https://store.steampowered.com/app/1546090/RAIDBORN/
-###### https://store.steampowered.com/app/2936080/ReSetna/
-###### https://store.steampowered.com/app/2909110/Nuclear_Nightmare/
-###### https://store.steampowered.com/app/1875060/Reus_2/
-###### https://store.steampowered.com/app/2073250/Rift_of_the_NecroDancer/
-###### https://store.steampowered.com/app/2776780/Blood_Bar_Tycoon/
-###### https://store.steampowered.com/app/2346410/Border_Pioneer/
-###### https://store.steampowered.com/app/2397250/Big_Helmet_Heroes/
-###### https://store.steampowered.com/app/1627350/DEAD_LETTER_DEPT/
-###### https://store.steampowered.com/app/3108510/FlyKnight/
-###### https://store.steampowered.com/app/2442460/Citizen_Sleeper_2_Starward_Vector/
-###### https://store.steampowered.com/app/2058570/Rift_Wizard_2/
-###### https://store.steampowered.com/app/2073250/Rift_of_the_NecroDancer/
-###### https://store.steampowered.com/app/2756920/Keep_Driving/
-###### https://store.steampowered.com/app/3015620/Welcome_Back_Commander/
-###### https://store.steampowered.com/app/2560500/Astral_Throne/
-###### https://store.steampowered.com/app/638510/dotAGE/
-###### https://store.steampowered.com/app/1699480/KLET/
-###### https://store.steampowered.com/app/1239080/Door_Kickers_2_Task_Force_North/
-###### https://store.steampowered.com/app/3098470/Arctic_Motel_Simulator/
-###### https://store.steampowered.com/app/2308630/Dawnfolk/
-###### https://store.steampowered.com/app/1701520/Afterimage/
-###### https://store.steampowered.com/app/3099000/Guns_of_Fury/
-###### https://store.steampowered.com/app/1049410/Superliminal/
-###### https://store.steampowered.com/app/603960/Star_of_Providence/
-###### https://store.steampowered.com/app/2307170/Everwarder/
-###### https://store.steampowered.com/app/3035500/Simulyator_Fentezijnyx_Kart/
-###### https://store.steampowered.com/app/2401410/Cabernet/
-###### https://store.steampowered.com/app/2794830/Cinnabunny/
-###### https://store.steampowered.com/app/3014520/BrokenLore_LOW/
-###### https://store.steampowered.com/app/3225010/SPARTA_2035/
-###### https://store.steampowered.com/app/2698460/Shiftn_Slay/
-###### https://store.steampowered.com/app/2536960/Zavesa_tmy_Legenda_o_pyati_kolczax/
-###### https://store.steampowered.com/app/3011030/NOSKIN/
-###### https://store.steampowered.com/app/510420/The_Hex/
-###### https://store.steampowered.com/app/1775490/Slice__Dice/
-###### https://store.steampowered.com/app/3138780/Do_No_Harm/
-###### https://store.steampowered.com/app/3109580/I_Am_Legion_Stand_Survivors/
-###### https://store.steampowered.com/app/2067920/Rogue__Genesia/
-###### https://store.steampowered.com/app/3138780/Do_No_Harm/
-###### https://store.steampowered.com/app/3316750/Gamma_Zero/
-###### https://store.steampowered.com/app/3255510/Bolide/
-###### https://store.steampowered.com/app/3132780/Forestygian/
-###### https://store.steampowered.com/app/3431040/Thats_not_my_Neighbor/
-###### https://store.steampowered.com/app/2259310/ORDER_13/
-###### https://store.steampowered.com/app/1932210/Takara_Cards/
-###### https://store.steampowered.com/app/2191050/LIFE_EFFECT
-###### https://store.steampowered.com/app/2129810/Reignbreaker/
-###### https://store.steampowered.com/app/2446600/Dark_Deity_2/
-###### https://store.steampowered.com/app/2407270/AI_LIMIT/
-###### https://store.steampowered.com/app/2680010/The_First_Berserker_Khazan/
-###### https://store.steampowered.com/app/1911940/Twilight_Monk/
-###### https://store.steampowered.com/app/1084020/TheoTown/
-###### https://store.steampowered.com/app/1796470/Haste/
-###### https://store.steampowered.com/app/1082190/Elroy_and_the_Aliens/
-###### https://store.steampowered.com/app/1626620/Koira/
-###### https://store.steampowered.com/app/1882190/LiDAR_Exploration_Program/
-###### https://store.steampowered.com/app/3150030/Paper_Battlefield/
-###### https://store.steampowered.com/app/1557410/BLACK_WITCHCRAFT/
-###### https://store.steampowered.com/app/2977620/Squirreled_Away/
-###### https://store.steampowered.com/app/2697930/Commander_Quest/
-###### https://store.steampowered.com/app/3275010/Rogue_Loops/
-###### https://store.steampowered.com/app/3133060/Gnomes/
-###### https://store.steampowered.com/app/2784620/ROGUE_FLIGHT/
-###### https://store.steampowered.com/app/3334430/The_Fools_Apprentice/
-###### https://store.steampowered.com/app/2732100/Medieval_Blacksmith/
-###### https://store.steampowered.com/app/2819870/Velikie_Derzhavy/
-###### https://store.steampowered.com/app/2994010/Chains_of_Freedom/
-###### https://store.steampowered.com/app/1989760/Pax_Augusta/
-###### https://store.steampowered.com/app/2616140/Sunset_Motel/
-###### https://store.steampowered.com/app/1486920/Tempest_Rising/
-###### https://store.steampowered.com/app/1989070/Synergy/
-###### https://store.steampowered.com/app/1795510/Rise_of_Rebellion/
-###### https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/
-###### https://store.steampowered.com/app/2458310/New_Arc_Line/
-###### https://store.steampowered.com/app/3401490/Replicube/
-###### https://store.steampowered.com/app/301280/Skin_Deep/
-###### https://store.steampowered.com/app/2244130/Ratopia/
-###### https://store.steampowered.com/app/1954160/To_Pixelia/
-###### https://store.steampowered.com/app/2525310/Drop_Duchy/
-###### https://store.steampowered.com/app/2787320/Revenge_of_the_Savage_Planet/
-###### https://store.steampowered.com/app/3179730/Deck_of_Haunts/
-###### https://store.steampowered.com/app/3226530/Tower_Dominion/
-###### https://store.steampowered.com/app/551620/Approaching_Infinity/
-###### https://store.steampowered.com/app/1373090/Yes_Your_Grace_2_Snowfall/
-###### https://store.steampowered.com/app/2157710/Hordes_of_Hunger/
-###### https://store.steampowered.com/app/3201910/RailGods_of_Hysterra/
-###### https://store.steampowered.com/app/1961600/Darfall/
-###### https://store.steampowered.com/app/2924310/Anoxia_Station/
-###### https://store.steampowered.com/app/1864880/Roman_Triumph_Survival_City_Builder/
-###### https://store.steampowered.com/app/2481670/Dino_Path_Trail/
-###### https://store.steampowered.com/app/1839810/Out_Of_Hands/
-###### https://store.steampowered.com/app/3400000/Cubic_Odyssey/
-###### https://store.steampowered.com/app/3580580/Jacksmith_Weapons_and_Warriors/
-###### https://store.steampowered.com/app/1733110/Of_Life_and_Land/
-###### https://store.steampowered.com/app/2137760/Crafty_Survivors/
-###### https://store.steampowered.com/app/3195790/White_Knuckle/
-###### https://store.steampowered.com/app/3411020/Villages__Dungeons/
-###### https://store.steampowered.com/app/3339780/Desktop_Survivors_98/
-###### https://store.steampowered.com/app/2184350/Guild_Saga_Vanished_Worlds/
-###### https://store.steampowered.com/app/1396540/Twilight_Wars/
-###### https://store.steampowered.com/app/3066310/Final_Outpost_Polnoe_Izdanie/
-###### https://store.steampowered.com/app/285110/GearCity/
-###### https://store.steampowered.com/app/2784470/9_Kings/
-###### https://store.steampowered.com/app/2092970/The_Book_of_Aaru/
-###### https://store.steampowered.com/app/2853590/Void_War/
-###### https://store.steampowered.com/app/1150440/Aliens_Dark_Descent/
-###### https://store.steampowered.com/app/1668290/Dungeons_of_Aether/
-###### https://store.steampowered.com/app/2803280/Dragon_Is_Dead/
-###### https://store.steampowered.com/app/512790/Quern_Vechnye_mysli/
-###### https://store.steampowered.com/app/2564520/Lost_in_Random_The_Eternal_Die/
-###### https://store.steampowered.com/app/3483740/Cast_n_Chill/
-###### https://store.steampowered.com/app/2958570/Guards_II_Chaos_in_Hell/
-###### https://store.steampowered.com/app/1335830/Lens_Island/
-###### https://store.steampowered.com/app/3339780/Desktop_Survivors_98/
-###### https://store.steampowered.com/app/1167630/Teardown/
-###### https://store.steampowered.com/app/1640300/Project_Warlock_II/
-###### https://store.steampowered.com/app/2275490/Kaizen_A_Factory_Story/
-###### https://store.steampowered.com/app/1646790/Striving_for_Light/
-###### https://store.steampowered.com/app/2827680/Block_Factory/
-###### https://store.steampowered.com/app/3209480/Last_Report/
-###### https://store.steampowered.com/app/2821800/Drill_Core/
-###### https://store.steampowered.com/app/2132430/XXX_CYBERRAT_XXX/
-###### https://store.steampowered.com/app/1313290/Let_Them_Trade/
-###### https://store.steampowered.com/app/2323980/Dungeons__Jewels/
-###### https://store.steampowered.com/app/3298940/Static_Dread_The_Lighthouse/
-###### https://store.steampowered.com/app/2133760/Tiny_Bookshop/
-###### https://store.steampowered.com/app/1201700/Warnament/
-###### https://store.steampowered.com/app/2274620/Discounty/
-###### https://store.steampowered.com/app/3325500/Worldwide_Rush/
-###### https://store.steampowered.com/app/2453160/Sword_of_the_Sea/
-###### https://store.steampowered.com/app/3410180/Overlooting/
-###### https://store.steampowered.com/app/1622630/Otherskin/
-###### https://store.steampowered.com/app/3167970/Starless_Abyss/
-###### https://store.steampowered.com/app/1411020/Perennial_Order/
-###### https://store.steampowered.com/app/2885870/Strange_Antiquities/
-###### https://store.steampowered.com/app/1811330/Lord_Ambermaze/
-###### https://store.steampowered.com/app/2789460/Ale_Abbey__Monastery_Brewery_Tycoon/
-###### https://store.steampowered.com/app/2321470/Deep_Rock_Galactic_Survivor/
-###### https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
-###### https://store.steampowered.com/app/2533600/Bloodthief/
-###### https://store.steampowered.com/app/2908500/Buggos_2/
-###### https://store.steampowered.com/app/3664250/AstroPlanet
-###### https://store.steampowered.com/app/3115220/Town_to_City
-###### https://store.steampowered.com/app/3603940/Soviet_Survival
-###### https://store.steampowered.com/app/2509200/ERA_ONE
-###### https://store.steampowered.com/app/3869630/Colony_37
-###### https://store.steampowered.com/app/1620730/Hell_is_Us
-###### https://store.steampowered.com/app/2377280/Eriksholm_The_Stolen_Dream
-###### https://store.steampowered.com/app/1330430/Celestial_Empire
-###### https://store.steampowered.com/app/1532200/Mars_First_Logistics
-###### https://store.steampowered.com/app/3405340/Megabonk
-###### https://store.steampowered.com/app/3407390/ENDLESS_Legend_2
-###### https://store.steampowered.com/app/2908500/Buggos_2/
-###### https://store.steampowered.com/app/2481640/Mage_and_Monsters_II/
-###### https://store.steampowered.com/app/2088840/Picayune_Dreams/
-###### https://store.steampowered.com/app/1315610/Source_of_Madness/
-###### https://store.steampowered.com/app/2147380/Heroes_of_Science_and_Fiction/
-###### https://store.steampowered.com/app/2419670/Eclipsium/
-###### https://store.steampowered.com/app/3314790/CloverPit/
-###### https://store.steampowered.com/app/1227690/Severed_Steel/
-###### https://store.steampowered.com/app/2005870/House_of_Necrosis/
-###### https://store.steampowered.com/app/2530490/Lost_Eidolons_Veil_of_the_Witch/
-###### https://store.steampowered.com/app/2676540/Brush_Burial/
-###### https://store.steampowered.com/app/2062430/BALL_x_PIT/
-###### https://store.steampowered.com/app/1105330/Dark_Moon/
-###### https://store.steampowered.com/app/2878450/Master_of_Command/
-###### https://store.steampowered.com/app/1069650/Ultimate_Admiral_Age_of_Sail/
-###### https://store.steampowered.com/app/3592140/Anima_Gate_of_Memories_III_Remaster/
-###### https://store.steampowered.com/app/3017330/Verho__Curse_of_Faces/
-###### https://store.steampowered.com/app/1159690/Voidtrain/
-###### https://store.steampowered.com/app/2980260/Hypogea/
-###### https://store.steampowered.com/app/2719750/Star_Birds/
-###### https://store.steampowered.com/app/926990/WolfQuest_Anniversary_Edition/
-###### https://store.steampowered.com/app/666150/Prehistoric_Kingdom/
-###### https://store.steampowered.com/app/1778840/Spirit_of_the_North_2/
-###### https://store.steampowered.com/app/1395520/The_Sance_of_Blake_Manor/
-###### https://store.steampowered.com/app/3467710/Wall_World_2/
-###### https://store.steampowered.com/app/1021210/Cyber_Knights_Flashpoint/
-###### https://store.steampowered.com/app/632300/Hobo_Tough_Life/
-###### https://store.steampowered.com/app/3633250/Junji_Ito_Maniac_An_Infinite_Gaol/
-###### https://store.steampowered.com/app/2804610/Tails_of_Glimmervale/
-###### https://store.steampowered.com/app/2827750/Fatal_Claw/
-###### https://store.steampowered.com/app/2325920/Forestrike/
-###### https://store.steampowered.com/app/2092850/Krzyacy__The_Knights_of_the_Cross/
-###### https://store.steampowered.com/app/1649950/News_Tower/
-###### https://store.steampowered.com/app/2159270/Kingdoms_of_the_Dump/
-###### https://store.steampowered.com/app/2225960/Noobs_Are_Coming/
-###### https://store.steampowered.com/app/2983410/Xenopurge/
-###### https://store.steampowered.com/app/2238470/Grimshire/
-###### https://store.steampowered.com/app/1904480/Absolum/
-###### https://store.steampowered.com/app/3669570/Alchemy_Factory/
-###### https://store.steampowered.com/app/3293010/Easy_Delivery_Co/
-###### https://store.steampowered.com/app/2108180/Swordhaven_Iron_Conspiracy/
-###### https://store.steampowered.com/app/1691190/Rogue_Waters/
-###### https://store.steampowered.com/app/2407270/AI_LIMIT/
-###### https://store.steampowered.com/app/3228590/Deadzone_Rogue/
-###### https://store.steampowered.com/app/1699230/Hail_to_the_Rainbow/
-###### https://store.steampowered.com/app/1206410/Kristala/
-###### https://store.steampowered.com/app/3016090/Eternal_Escape_castle_of_shadows/
-###### https://store.steampowered.com/app/2155180/Pioneers_of_Pagonia/
-###### https://store.steampowered.com/app/3985950/RIP__Straxovka_Pererozhdenij/
-###### https://store.steampowered.com/app/2820820/Jotunnslayer_Hordes_of_Hel/
-###### https://store.steampowered.com/app/2195410/Songs_of_Silence/
-###### https://store.steampowered.com/app/1315180/Spark_in_the_Dark/
-###### https://store.steampowered.com/app/2541530/AETHUS/
-###### https://store.steampowered.com/app/1830290/Fall_of_an_Empire/
-###### https://store.steampowered.com/app/3064810/Strategos/
-###### https://store.steampowered.com/app/4540810/Throne_of_Shards/
-###### https://store.steampowered.com/app/1570510/Undernauts_Labyrinth_of_Yomi/
-###### https://store.steampowered.com/app/1161830/Age_of_Reforging_The_Freelands/
-###### https://store.steampowered.com/app/2461280/Lessaria_Fantasy_Kingdom_Sim/
-###### https://store.steampowered.com/app/2657930/Erannorth_Renaissance/
-###### https://store.steampowered.com/app/3796960/Elemental_Reforged/
-###### https://store.steampowered.com/app/2206210/GYLT/
-###### https://store.steampowered.com/app/2830030/MOTORSLICE/
-###### https://store.steampowered.com/app/3418990/_/
-###### https://store.steampowered.com/app/4078200/Dwarf_Eats_Mountain/
-###### https://store.steampowered.com/app/3542380/Rune_Dice/
-###### https://store.steampowered.com/app/2091020/Blades_of_Fire
-###### https://store.steampowered.com/app/1507720/Marchen_Forest
-###### https://store.steampowered.com/app/1866300/Dawn_Apart
-###### https://store.steampowered.com/app/3690030/The_Last_Gas_Station
-###### https://store.steampowered.com/app/3041230/Windrose
-###### https://store.steampowered.com/app/3057670/Pluto
-###### https://store.steampowered.com/app/1933000/Luna_Abyss/
-###### https://store.steampowered.com/app/2735580/Netherworld_Covenant/
-###### https://store.steampowered.com/app/4135750/FEED_THE_QUEEN/
-###### https://store.steampowered.com/app/2186990/Fatekeeper/
-###### https://store.steampowered.com/app/2597080/Realm_of_Ink/
-###### https://store.steampowered.com/app/563840/LOST_EMBER/
-###### https://store.steampowered.com/app/3709430/Witchs_Apocalyptic_Journey/
-###### https://store.steampowered.com/app/2958790/Cyclopean_The_Great_Abyss/
-###### https://store.steampowered.com/app/1116050/Starminer/
-###### https://store.steampowered.com/app/3115220/Town_to_City/
-###### https://store.steampowered.com/app/2904040/Cheap_Car_Repair/
-###### https://store.steampowered.com/app/1875580/Mina_the_Hollower/
-###### https://store.steampowered.com/app/3833760/You_Know_The_Drill/
-###### https://store.steampowered.com/app/4135750/FEED_THE_QUEEN/
-###### https://store.steampowered.com/app/3337380/Tabletop_Tavern/
-###### https://store.steampowered.com/app/1369700/Solar_Expanse__Space_Exploration_Manager/
-###### https://store.steampowered.com/app/2226430/CraftCraft_Fantasy_Merchant_Simulator/
-###### https://store.steampowered.com/app/4064510/MOLE/
-###### https://store.steampowered.com/app/3133060/Gnomes/
-###### https://store.steampowered.com/app/661790/Witch_Hunt/
-###### https://store.steampowered.com/app/2004640/Svarogs_Dream/
-###### https://store.steampowered.com/app/2275440/Solar_Nations_2/
-###### https://store.steampowered.com/app/2414270/Sunderfolk/
-###### https://store.steampowered.com/app/3156770/Witchfire/
-###### https://store.steampowered.com/app/1716310/Awaken__Astral_Blade/
-###### https://store.steampowered.com/app/1910680/Orb_of_Creation/
-###### https://store.steampowered.com/app/1812450/Bellwright/
-###### https://store.steampowered.com/app/3105440/Heroes_of_Might_and_Magic_Olden_Era/
-###### https://store.steampowered.com/app/2141730/Backrooms_Escape_Together/
-###### https://store.steampowered.com/app/606160/ROUTINE/
-###### https://store.steampowered.com/app/1836560/Aether__Iron/
-###### https://store.steampowered.com/app/1675860/Junkster/
-###### https://store.steampowered.com/app/4701370/Come_in/
-###### https://store.steampowered.com/app/2446600/Dark_Deity_2/
-###### https://store.steampowered.com/app/2288470/Aethermancer/
-###### https://store.steampowered.com/app/4380490/Cat_Mail_Co/
-###### https://store.steampowered.com/app/367270/Angels_Fall_First/
-###### https://store.steampowered.com/app/2209900/Moonlight_Peaks/
-###### https://store.steampowered.com/app/3722660/Cosmodrill/
-###### https://store.steampowered.com/app/4049910/Nuclear_Epoch/
-###### https://store.steampowered.com/app/3213120/Machinefall/
-###### https://store.steampowered.com/app/1330430/Celestial_Empire/
-###### https://store.steampowered.com/app/2517220/ENTITY_THE_BLACK_DAY/
-###### https://store.steampowered.com/app/2646720/Dead_Weight/
-###### https://store.steampowered.com/app/4478640/RyukzakPodzemele/
-###### https://store.steampowered.com/app/1688320/OneBit_Adventure/
-###### https://store.steampowered.com/app/2056210/LONESTAR/
-###### https://store.steampowered.com/app/3722330/Shift_At_Midnight/
-###### https://store.steampowered.com/app/2186990/Fatekeeper/
-###### https://store.steampowered.com/app/1790930/Crisol_Theater_of_Idols/
-###### https://store.steampowered.com/app/3116700/Reap_and_Rush/
-###### https://store.steampowered.com/app/651500/My_Memory_of_Us/
-###### https://store.steampowered.com/app/3843520/The_Temple_of_Elemental_Evil/
-###### https://store.steampowered.com/app/1368140/Corsair_Cove/
-###### https://store.steampowered.com/app/2436940/Sephiria/
-###### https://store.steampowered.com/app/1714510/Kusan_City_of_Wolves/
-###### https://store.steampowered.com/app/2208350/Total_Chaos/
-###### https://store.steampowered.com/app/2001760/Beast_of_Reincarnation/
-###### https://store.steampowered.com/app/4078110/Suncraft/
-###### https://store.steampowered.com/app/3997240/Osta/
-###### https://store.steampowered.com/app/4160880/Ember_Seeker/
-###### https://store.steampowered.com/app/3432480/Shards_of_Order/
-###### https://store.steampowered.com/app/951770/Forsaken_Realms_Vahrins_Call/
-###### https://store.steampowered.com/app/3440070/Dinoblade/
-###### https://store.steampowered.com/app/931060/Tormentum_II/
-###### https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/
-###### https://store.steampowered.com/app/2426120/Concubine/
-###### https://store.steampowered.com/app/1259840/The_House_of_Da_Vinci_2/
-###### https://store.steampowered.com/app/1442520/Akatori/
-###### https://store.steampowered.com/app/4927490/Cleaning_Up_The_Puzzle_Gallery/
-###### https://store.steampowered.com/app/3568280/Star_Haul_Tycoon/
-###### https://store.steampowered.com/app/4931430/Logic_Foundry/
-###### https://store.steampowered.com/app/4377370/Gargadusas_Tower/
-###### https://store.steampowered.com/app/3978250/Sector_Space/
-###### https://store.steampowered.com/app/1533680/Dead_Grid/
-###### https://store.steampowered.com/app/1782460/Hell_Clock/
-###### https://store.steampowered.com/app/3144340/Cult_of_PiN/
-###### https://store.steampowered.com/app/2513490/HELL_GALAXY/
-###### https://store.steampowered.com/app/4164790/Survival_Log/
-###### https://store.steampowered.com/app/3423990/Frozen_Ship/
-###### https://store.steampowered.com/app/2542020/Duskfade/
-###### https://store.steampowered.com/app/4246860/Security_51/
-###### https://store.steampowered.com/app/1939100/Go_Home_Annie_An_SCP_Game/
-###### https://store.steampowered.com/app/4042160/Static_Dread_The_Submarine/
-###### https://store.steampowered.com/app/3091140/Lootbound/
-###### https://store.steampowered.com/app/2226430/CraftCraft_Fantasy_Merchant_Simulator/
-###### https://store.steampowered.com/app/2584270/Mortal_Shell_II/
-###### https://store.steampowered.com/app/4317690/Crimson_Moon/
-###### https://store.steampowered.com/app/3849000/The_Lantern_of_the_Laughless_Saint/
-###### https://store.steampowered.com/app/2436940/Sephiria/
-###### https://store.steampowered.com/app/4364910/Ruins_of_Dawn/
-###### https://store.steampowered.com/app/2454600/Ironsand/
-###### https://store.steampowered.com/app/2827750/Fatal_Claw/
-###### https://store.steampowered.com/app/2499040/Volkolak_The_Will_of_Gods/
-###### https://store.steampowered.com/app/2083160/Disfigure/
-###### https://store.steampowered.com/app/1299290/Somber_Echoes/
-###### https://store.steampowered.com/app/4423580/_/
-###### https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/
-###### https://store.steampowered.com/app/1864690/Veterum/
-###### https://store.steampowered.com/app/3302080/Effulgence_RPG/
-###### https://store.steampowered.com/app/1890310/Rogue_Blight/
-###### https://store.steampowered.com/app/3560110/Fracture_Point/
-###### https://store.steampowered.com/app/3373500/Scavland/
-###### https://store.steampowered.com/app/2798330/Dungeon_Settlers/
-###### https://store.steampowered.com/app/3711050/BeaterCore/
-###### https://store.steampowered.com/app/1091870/Theropods/
-###### https://store.steampowered.com/app/3195440/Welcome_to_Elderfield/
-###### https://store.steampowered.com/app/3271280/Shroom_and_Gloom/
-###### https://store.steampowered.com/app/3302080/Effulgence_RPG/
-###### https://store.steampowered.com/app/394220/Last_Horizon/
-###### https://store.steampowered.com/app/2402680/_/
-###### https://store.steampowered.com/app/3180340/RIG_Riot/
-###### https://store.steampowered.com/app/2280060/Tenebris_Terra_Incognita/
-###### https://store.steampowered.com/app/3808690/Pathogenic/
-###### https://store.steampowered.com/app/4216280/Dverghold/
-###### https://store.steampowered.com/app/3981100/Leaf_it_Alone/
-###### https://store.steampowered.com/app/605230/Grey_Hack/
-###### https://store.steampowered.com/app/2280060/Tenebris_Terra_Incognita/
-###### https://store.steampowered.com/app/4146760/Apocalypter/
-###### https://store.steampowered.com/app/3510740/Normal_Golf_Game/
-###### https://store.steampowered.com/app/2067820/RetroSpace/
-###### https://store.steampowered.com/app/1706510/Songs_of_Glimmerwick/
-###### https://store.steampowered.com/app/1488490/Nivalis_Nights/
-###### https://store.steampowered.com/app/4358690/Graveyard_Keeper_2/
-###### https://store.steampowered.com/app/3205380/Omelet_You_Cook/
-###### https://store.steampowered.com/app/4358430/DarkRay/
-###### https://store.steampowered.com/app/2895680/Below_Rusted_Gods/
-###### https://store.steampowered.com/app/1266430/_Lost_In_Fantaland/
-###### https://store.steampowered.com/app/1605850/ZeroSpace/
-###### https://store.steampowered.com/app/3523750/Down_with_the_Ship/
-###### https://store.steampowered.com/app/3784030/RACCOIN_Coin_Pusher_Roguelike/
-###### https://store.steampowered.com/app/2501600/DICEOMANCER/
-###### https://store.steampowered.com/app/4681880/Dragon_Kisser/
-###### https://store.steampowered.com/app/1710820/Cleared_Hot/
-###### https://store.steampowered.com/app/4358660/Hull_Rupture/
-###### https://store.steampowered.com/app/1677110/Lightyear_Frontier/
-###### https://store.steampowered.com/app/2411200/Underkeep/
-###### https://store.steampowered.com/app/4576490/Casualties_Unknown/
-###### https://store.steampowered.com/app/3629430/DREADMOOR/
-###### https://store.steampowered.com/app/1374680/Hazard_Levels/
-###### https://store.steampowered.com/app/3699590/Well_Dweller/
-###### https://store.steampowered.com/app/2057760/Esoteric_Ebb/
-###### https://store.steampowered.com/app/1799840/Queens_Domain/
-###### https://store.steampowered.com/app/1769830/As_We_Descend/
-###### https://store.steampowered.com/app/2840000/Lumina_Veil/
-###### https://store.steampowered.com/app/3484100/
-###### https://store.steampowered.com/app/2684630/Endacopia/
-###### https://store.steampowered.com/app/4672030/Malignus/
-###### https://store.steampowered.com/app/4627110/Fell_Sell/
-###### https://store.steampowered.com/app/4274730/Roguefort/
-###### https://store.steampowered.com/app/3810510/DERELIKT/
-###### https://store.steampowered.com/app/1602620/Deadzoned/
-###### https://store.steampowered.com/app/4149030/Ad_Iterum/
-###### https://store.steampowered.com/app/4356100/
-###### https://store.steampowered.com/app/3972980/Mirklurk_Every_Step_Matters/
-###### https://store.steampowered.com/app/4018330/Lord_of_Undead/
-###### https://store.steampowered.com/app/4562940/HOPE_01/
-###### https://store.steampowered.com/app/2548880/Divine_Frequency/
-###### https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/
-###### https://store.steampowered.com/app/5195200/Engagement
-###### https://store.steampowered.com/app/4576490/Casualties_Unknown
-###### https://store.steampowered.com/app/1534980/Terminus_Zombie_Survivors/
-###### https://store.steampowered.com/app/2430390/DYSPLACED/
-###### https://store.steampowered.com/app/3797790/
+| Название | Дата выпуска | Жанр | Ссылка на Steam |
+| :---: | :---: | :---: | :---: |
+| SpaceBourne 2 | 18.11.2025 | Action, Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/1646850](https://s.team/a/1646850) |
+| Underspace | 10.04.2024 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/1111930](https://s.team/a/1111930) |
+| Tainted Grail: Conquest | 27.05.2021 | Action, Indie, RPG | [s.team/a/1199030](https://s.team/a/1199030) |
+| The Entropy Centre | 03.11.2022 | Adventure | [s.team/a/1730590](https://s.team/a/1730590) |
+| Last Epoch | 21.02.2024 | Action, Adventure, Indie, RPG | [s.team/a/899770](https://s.team/a/899770) |
+| Pacific Drive | 21.02.2024 | Action, Adventure, Indie, Racing, Simulation | [s.team/a/1458140](https://s.team/a/1458140) |
+| King Arthur: Legion IX | 09.05.2024 | RPG, Strategy | [s.team/a/2739830](https://s.team/a/2739830) |
+| Beyond Hanwell | 26.09.2024 | Action, Adventure, Indie | [s.team/a/2565550](https://s.team/a/2565550) |
+| ASKA | 20.06.2024 | Adventure, Simulation, Strategy, Early Access | [s.team/a/1898300](https://s.team/a/1898300) |
+| Palworld | 09.07.2026 | Action, Adventure, Indie, RPG | [s.team/a/1623730](https://s.team/a/1623730) |
+| Star Trucker | 03.09.2024 | Simulation | [s.team/a/2380050](https://s.team/a/2380050) |
+| Ereban: Shadow Legacy | 10.04.2024 | Action, Adventure, Indie | [s.team/a/1671360](https://s.team/a/1671360) |
+| Another Crab's Treasure | 25.04.2024 | Action, Adventure, Indie | [s.team/a/1887840](https://s.team/a/1887840) |
+| Lorn's Lure | 20.09.2024 | Action, Adventure, Indie | [s.team/a/1417930](https://s.team/a/1417930) |
+| Still Wakes the Deep | 18.06.2024 | Action, Adventure, Indie | [s.team/a/1622910](https://s.team/a/1622910) |
+| Ancestors Legacy | 22.05.2018 | Strategy | [s.team/a/620590](https://s.team/a/620590) |
+| The Age of Decadence | 14.10.2015 | Indie, RPG | [s.team/a/230070](https://s.team/a/230070) |
+| Hellish Quart | 16.02.2021 | Action, Early Access | [s.team/a/1000360](https://s.team/a/1000360) |
+| Captain of Industry | 31.05.2022 | Indie, Simulation, Strategy, Early Access | [s.team/a/1594320](https://s.team/a/1594320) |
+| Soulslinger: Envoy of Death | 17.04.2025 | Action, Adventure, Indie | [s.team/a/2429240](https://s.team/a/2429240) |
+| Colony Ship: A Post-Earth Role Playing Game | 09.11.2023 | RPG | [s.team/a/648410](https://s.team/a/648410) |
+| The Awakener: Forgotten Oath | 06.11.2023 | Action, RPG | [s.team/a/2527660](https://s.team/a/2527660) |
+| Enshrouded | 15.10.2026 | Action, Adventure, Indie, RPG | [s.team/a/1203620](https://s.team/a/1203620) |
+| Wartales | 12.04.2023 | Adventure, Indie, RPG, Strategy | [s.team/a/1527950](https://s.team/a/1527950) |
+| The Talos Principle 2 | 02.11.2023 | Action, Adventure | [s.team/a/835960](https://s.team/a/835960) |
+| King Arthur: Knight's Tale | 26.04.2022 | RPG, Strategy | [s.team/a/1157390](https://s.team/a/1157390) |
+| Old World | 18.05.2022 | RPG, Simulation, Strategy | [s.team/a/597180](https://s.team/a/597180) |
+| Galactic Civilizations IV | 19.10.2023 | Simulation, Strategy | [s.team/a/1357210](https://s.team/a/1357210) |
+| Shadows of Doubt | 26.09.2024 | Action, Adventure, Indie, RPG | [s.team/a/986130](https://s.team/a/986130) |
+| Juno: New Origins | 26.01.2023 | Indie, Simulation | [s.team/a/870200](https://s.team/a/870200) |
+| Bloomtown: A Different Story | 24.09.2024 | Adventure, Indie, RPG | [s.team/a/2445990](https://s.team/a/2445990) |
+| 绝世好武功 The Matchless KungFu | 05.11.2024 | Indie, RPG, Strategy | [s.team/a/1696440](https://s.team/a/1696440) |
+| Critter Cove | 10.09.2024 | Adventure, Casual, Simulation, Early Access | [s.team/a/1631470](https://s.team/a/1631470) |
+| Clanfolk | 14.07.2022 | RPG, Simulation, Strategy, Early Access | [s.team/a/1700870](https://s.team/a/1700870) |
+| Slay or Fall | 28.08.2025 | Casual, Simulation | [s.team/a/3170730](https://s.team/a/3170730) |
+| The Eternal Cylinder | 13.10.2022 | Action, Adventure | [s.team/a/865680](https://s.team/a/865680) |
+| F.I.S.T.: Forged In Shadow Torch | 02.10.2021 | Action, Adventure, Indie, RPG, Simulation, Sports | [s.team/a/1330470](https://s.team/a/1330470) |
+| Lies of P | 18.09.2023 | Action, Adventure, RPG | [s.team/a/1627720](https://s.team/a/1627720) |
+| REMNANT II® | 25.07.2023 | Action, Adventure, RPG | [s.team/a/1282100](https://s.team/a/1282100) |
+| Alaloth: Champions of The Four Kingdoms | 21.11.2024 | Action, Adventure, Indie, RPG, Strategy | [s.team/a/919360](https://s.team/a/919360) |
+| Teenage Mutant Ninja Turtles: Shredder's Revenge | 16.06.2022 | Action, Adventure, Casual, Indie | [s.team/a/1361510](https://s.team/a/1361510) |
+| Gunfire Reborn | 17.11.2021 | Action, Adventure, Indie, RPG | [s.team/a/1217060](https://s.team/a/1217060) |
+| Asterigos: Curse of the Stars | 11.10.2022 | Action, Adventure, RPG | [s.team/a/1731070](https://s.team/a/1731070) |
+| Railroads & Catacombs | 06.06.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/1156060](https://s.team/a/1156060) |
+| The Bloodline | 05.10.2023 | Action, Indie, RPG, Early Access | [s.team/a/1159290](https://s.team/a/1159290) |
+| Summum Aeterna | 14.09.2023 | Action, Adventure, Indie, RPG | [s.team/a/1815230](https://s.team/a/1815230) |
+| Astrox Imperium | 22.03.2019 | Adventure, Casual, Indie, RPG, Simulation, Early Access | [s.team/a/954870](https://s.team/a/954870) |
+| INDUSTRIA | 30.09.2021 | Action, Adventure, Indie | [s.team/a/1172650](https://s.team/a/1172650) |
+| Cult of the Lamb | 11.08.2022 | Action, Adventure, Indie, Strategy | [s.team/a/1313140](https://s.team/a/1313140) |
+| Sea of Stars: Sunset Edition | 28.08.2023 | Adventure, Indie, RPG | [s.team/a/1244090](https://s.team/a/1244090) |
+| Strategic Mind: Spirit of Liberty | 28.08.2023 | Simulation, Strategy | [s.team/a/1474770](https://s.team/a/1474770) |
+| Blood West | 05.12.2023 | Action, Indie, RPG | [s.team/a/1587130](https://s.team/a/1587130) |
+| Planet of Lana | 23.05.2023 | Action, Adventure, Indie | [s.team/a/1608230](https://s.team/a/1608230) |
+| Ghostlore | 17.05.2023 | Action, Indie, RPG | [s.team/a/1783280](https://s.team/a/1783280) |
+| Railroader | 07.12.2023 | Simulation, Strategy, Early Access | [s.team/a/1683150](https://s.team/a/1683150) |
+| Urtuk: The Desolation | 27.02.2021 | RPG, Strategy | [s.team/a/1181830](https://s.team/a/1181830) |
+| Valheim | 09.09.2026 | Action, Adventure, Indie, RPG | [s.team/a/892970](https://s.team/a/892970) |
+| Skul: The Hero Slayer | 20.01.2021 | Action, Indie | [s.team/a/1147560](https://s.team/a/1147560) |
+| Widow in the Endless Labyrinth | 01.11.2023 | Action, Indie | [s.team/a/2569170](https://s.team/a/2569170) |
+| Lunacid | 30.10.2023 | Indie, RPG | [s.team/a/1745510](https://s.team/a/1745510) |
+| Solium Infernum | 22.02.2024 | Indie, Strategy | [s.team/a/1893810](https://s.team/a/1893810) |
+| Against the Storm | 08.12.2023 | Simulation, Strategy | [s.team/a/1336490](https://s.team/a/1336490) |
+| Steelrising | 08.09.2022 | Action, Adventure, RPG | [s.team/a/1283400](https://s.team/a/1283400) |
+| Songs of Conquest | 20.05.2024 | Adventure, RPG, Strategy | [s.team/a/867210](https://s.team/a/867210) |
+| Wildermyth | 15.06.2021 | Indie, RPG, Strategy | [s.team/a/763890](https://s.team/a/763890) |
+| Inner Ashes | 29.06.2023 | Adventure, Indie | [s.team/a/1755340](https://s.team/a/1755340) |
+| Path of Achra | 07.05.2024 | RPG | [s.team/a/2128270](https://s.team/a/2128270) |
+| Deep Rock Galactic | 13.05.2020 | Action | [s.team/a/548430](https://s.team/a/548430) |
+| Terra Invicta | 05.01.2026 | Simulation, Strategy | [s.team/a/1176470](https://s.team/a/1176470) |
+| STASIS: BONE TOTEM | 31.05.2023 | Adventure, Indie | [s.team/a/1426010](https://s.team/a/1426010) |
+| Norland | 18.07.2024 | RPG, Simulation, Strategy, Early Access | [s.team/a/1857090](https://s.team/a/1857090) |
+| Chromosome Evil | 24.03.2022 | Strategy | [s.team/a/1035660](https://s.team/a/1035660) |
+| Corpse Keeper | 28.05.2024 | Action, Adventure, Indie, RPG, Strategy | [s.team/a/1601740](https://s.team/a/1601740) |
+| The Monster Breeder | 06.05.2025 | Indie, RPG, Simulation, Strategy | [s.team/a/1192440](https://s.team/a/1192440) |
+| Starcom: Unknown Space | 02.09.2024 | Action, Adventure, Indie, RPG | [s.team/a/1750770](https://s.team/a/1750770) |
+| Tactical Breach Wizards | 22.08.2024 | Adventure, Indie, RPG, Strategy | [s.team/a/1043810](https://s.team/a/1043810) |
+| My Beautiful Paper Smile | 14.10.2021 | Action, Adventure, Indie | [s.team/a/1036700](https://s.team/a/1036700) |
+| Between the Stars | 07.03.2024 | Action, Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/727130](https://s.team/a/727130) |
+| BIOMORPH | 05.04.2024 | Action, Adventure | [s.team/a/1430220](https://s.team/a/1430220) |
+| Brotato | 23.06.2023 | Action, Casual, Indie, RPG | [s.team/a/1942280](https://s.team/a/1942280) |
+| The Land of the Magnates | 27.08.2024 | Action, Adventure, RPG | [s.team/a/2816570](https://s.team/a/2816570) |
+| Tower of Time | 12.04.2018 | Indie, RPG, Strategy | [s.team/a/617480](https://s.team/a/617480) |
+| Conquest of Elysium 5 | 17.08.2021 | Indie, Strategy | [s.team/a/1606340](https://s.team/a/1606340) |
+| Крысотопия | 30.04.2025 | Adventure, Casual, Indie, Simulation, Strategy | [s.team/a/2244130](https://s.team/a/2244130) |
+| Beneath Oresa | 27.09.2023 | Indie, RPG, Strategy | [s.team/a/1803400](https://s.team/a/1803400) |
+| Solargene | 19.01.2026 | Indie, Simulation, Strategy | [s.team/a/1638300](https://s.team/a/1638300) |
+| Astrea: Six-Sided Oracles | 21.09.2023 | Casual, Indie, Strategy | [s.team/a/1755830](https://s.team/a/1755830) |
+| Dead Estate | 19.10.2021 | Action, Indie | [s.team/a/1484720](https://s.team/a/1484720) |
+| Anglerfish | 10.11.2022 | Action, Adventure, Indie | [s.team/a/1613670](https://s.team/a/1613670) |
+| Yog-Sothoth’s Yard | 19.10.2023 | Indie, RPG, Simulation | [s.team/a/2194530](https://s.team/a/2194530) |
+| Gamedec - Definitive Edition | 16.09.2021 | Adventure, Indie, RPG | [s.team/a/917720](https://s.team/a/917720) |
+| The Doors of Trithius | 15.08.2021 | Indie, RPG, Simulation, Strategy, Early Access | [s.team/a/1519490](https://s.team/a/1519490) |
+| Hollowbody | 12.09.2024 | Adventure, Indie | [s.team/a/2123640](https://s.team/a/2123640) |
+| Workers & Resources: Soviet Republic | 20.06.2024 | Simulation, Strategy | [s.team/a/784150](https://s.team/a/784150) |
+| IMMURE | 08.05.2019 | Indie | [s.team/a/932220](https://s.team/a/932220) |
+| HighFleet | 27.07.2021 | Action, Adventure, Indie, Strategy | [s.team/a/1434950](https://s.team/a/1434950) |
+| Undead Horde | 15.05.2019 | Action, Adventure, Indie, RPG | [s.team/a/790850](https://s.team/a/790850) |
+| Undead Horde 2: Necropolis | 30.03.2023 | Action, Adventure, RPG, Strategy | [s.team/a/2065810](https://s.team/a/2065810) |
+| Inscryption | 19.10.2021 | Adventure, Indie, Strategy | [s.team/a/1092790](https://s.team/a/1092790) |
+| Mars Horizon | 17.11.2020 | Indie, Simulation, Strategy | [s.team/a/765810](https://s.team/a/765810) |
+| High On Life | 13.12.2022 | Action, Adventure | [s.team/a/1583230](https://s.team/a/1583230) |
+| Jupiter Hell | 05.08.2021 | Indie, RPG, Strategy | [s.team/a/811320](https://s.team/a/811320) |
+| Medieval Dynasty | 23.09.2021 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/1129580](https://s.team/a/1129580) |
+| TUNIC | 16.03.2022 | Action, Adventure, RPG | [s.team/a/553420](https://s.team/a/553420) |
+| Withering Rooms | 05.04.2024 | Action, Adventure, RPG | [s.team/a/2006140](https://s.team/a/2006140) |
+| Beacon Pines | 22.09.2022 | Adventure, Casual, Indie | [s.team/a/1269640](https://s.team/a/1269640) |
+| Nobody Saves the World | 18.01.2022 | Action, Adventure, Indie, RPG | [s.team/a/1432050](https://s.team/a/1432050) |
+| Cogmind | 16.10.2017 | Adventure, Indie, RPG, Strategy, Early Access | [s.team/a/722730](https://s.team/a/722730) |
+| Zompiercer | 03.04.2020 | Action, Adventure, Indie, Early Access | [s.team/a/1262460](https://s.team/a/1262460) |
+| Cobalt Core | 08.11.2023 | Indie, Strategy | [s.team/a/2179850](https://s.team/a/2179850) |
+| ANIMAL WELL | 09.05.2024 | Action, Adventure, Indie | [s.team/a/813230](https://s.team/a/813230) |
+| Trials of Fire | 09.04.2021 | Indie, RPG, Strategy | [s.team/a/1038370](https://s.team/a/1038370) |
+| First Feudal | 08.04.2021 | Action, Indie, RPG, Simulation, Strategy | [s.team/a/733460](https://s.team/a/733460) |
+| Inspector Waffles | 23.03.2021 | Adventure, Indie | [s.team/a/1055850](https://s.team/a/1055850) |
+| The Last Spell | 09.03.2023 | Action, Indie, RPG, Strategy | [s.team/a/1105670](https://s.team/a/1105670) |
+| Death Trash | 05.08.2021 | Action, Indie, RPG, Early Access | [s.team/a/941460](https://s.team/a/941460) |
+| Soulash 2 | 04.12.2023 | Adventure, Indie, RPG, Strategy, Early Access | [s.team/a/2399160](https://s.team/a/2399160) |
+| Pathogenesis: Overcome | 04.09.2023 | Action, RPG, Early Access | [s.team/a/1067320](https://s.team/a/1067320) |
+| METAL DOGS | 23.03.2023 | Action, Indie, RPG | [s.team/a/1036740](https://s.team/a/1036740) |
+| Punch Club | 08.01.2016 | Indie, RPG, Strategy | [s.team/a/394310](https://s.team/a/394310) |
+| Punch Club 2: Fast Forward | 20.07.2023 | Adventure, Indie, RPG, Simulation, Sports, Strategy | [s.team/a/1161590](https://s.team/a/1161590) |
+| Satisfactory | 10.09.2024 | Adventure, Indie, Simulation, Strategy | [s.team/a/526870](https://s.team/a/526870) |
+| Mindustry | 26.09.2019 | Strategy | [s.team/a/1127400](https://s.team/a/1127400) |
+| Knights of Honor II: Sovereign | 06.12.2022 | Simulation, Strategy | [s.team/a/736820](https://s.team/a/736820) |
+| Shardpunk | 13.04.2023 | Indie, RPG, Simulation, Strategy | [s.team/a/1183800](https://s.team/a/1183800) |
+| TRADESMAN: Deal to Dealer | 27.08.2026 | Casual, Indie, RPG | [s.team/a/2555430](https://s.team/a/2555430) |
+| Nienix: Cosmic Warfare | 24.03.2023 | Action, Adventure, Indie, RPG | [s.team/a/1332760](https://s.team/a/1332760) |
+| Tiny Rogues | 23.09.2022 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/2088570](https://s.team/a/2088570) |
+| Above Snakes | 25.05.2023 | Adventure, RPG, Simulation | [s.team/a/1589120](https://s.team/a/1589120) |
+| Mind Over Magic | 12.02.2025 | Simulation | [s.team/a/1270580](https://s.team/a/1270580) |
+| Vendir: Plague of Lies | 30.05.2024 | RPG | [s.team/a/1478850](https://s.team/a/1478850) |
+| Stellar Tactics | 30.03.2026 | Adventure, Indie, RPG, Strategy | [s.team/a/465490](https://s.team/a/465490) |
+| Avorion | 09.03.2020 | Action, Indie, Simulation | [s.team/a/445220](https://s.team/a/445220) |
+| RAILGRADE | 13.10.2023 | Simulation, Strategy | [s.team/a/1355090](https://s.team/a/1355090) |
+| Into the Necrovale | 30.09.2024 | Action, Adventure, Indie, RPG | [s.team/a/1717090](https://s.team/a/1717090) |
+| Crusader Kings III | 01.09.2020 | RPG, Simulation, Strategy | [s.team/a/1158310](https://s.team/a/1158310) |
+| Library Of Ruina | 10.08.2021 | Indie, RPG, Strategy | [s.team/a/1256670](https://s.team/a/1256670) |
+| Stellar Monarch 2 | 03.10.2022 | Strategy | [s.team/a/1437750](https://s.team/a/1437750) |
+| Scorchlands | 25.07.2024 | Casual, Indie, Simulation, Strategy | [s.team/a/1090100](https://s.team/a/1090100) |
+| Deepest Chamber: Resurrection | 24.10.2023 | Indie, RPG, Strategy | [s.team/a/1552080](https://s.team/a/1552080) |
+| Bee Island | 25.08.2023 | Action, Casual, Indie, Simulation, Strategy | [s.team/a/2345020](https://s.team/a/2345020) |
+| Backpack Hero | 14.11.2023 | Adventure, Casual, Indie, RPG, Strategy | [s.team/a/1970580](https://s.team/a/1970580) |
+| Quasimorph | 31.07.2026 | Action, Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/2059170](https://s.team/a/2059170) |
+| Vanaris Tactics | 04.08.2022 | Indie, RPG, Strategy | [s.team/a/1599860](https://s.team/a/1599860) |
+| Monolith | 11.10.2023 | Adventure, Indie | [s.team/a/1542390](https://s.team/a/1542390) |
+| Cat Quest II | 24.09.2019 | Action, Adventure, Indie, RPG | [s.team/a/914710](https://s.team/a/914710) |
+| Plebby Quest: The Crusades | 08.04.2020 | Action, Adventure, Casual, Indie, RPG, Simulation, Strategy | [s.team/a/334310](https://s.team/a/334310) |
+| Moons of Ardan | 21.10.2021 | Simulation, Strategy, Early Access | [s.team/a/1694260](https://s.team/a/1694260) |
+| Knights of the Chalice 2 | 25.03.2022 | Adventure, Indie, RPG | [s.team/a/1233530](https://s.team/a/1233530) |
+| Force of Nature 2: Ghost Keeper | 27.05.2021 | Action, Adventure, Indie, RPG, Strategy | [s.team/a/1316230](https://s.team/a/1316230) |
+| Ludus Mortis | 06.03.2024 | Indie, RPG | [s.team/a/2197650](https://s.team/a/2197650) |
+| Hadean Tactics | 24.08.2023 | Indie, Strategy | [s.team/a/1260590](https://s.team/a/1260590) |
+| Intravenous | 26.07.2021 | Action, Indie | [s.team/a/1486630](https://s.team/a/1486630) |
+| WHAT THE GOLF? | 22.10.2020 | Action, Adventure, Casual, Indie, Simulation | [s.team/a/785790](https://s.team/a/785790) |
+| Lazy Galaxy 2 | 15.03.2022 | Indie, RPG, Strategy | [s.team/a/1477950](https://s.team/a/1477950) |
+| The Pioneers: Surviving Desolation | 20.01.2023 | RPG, Simulation, Strategy, Early Access | [s.team/a/1734390](https://s.team/a/1734390) |
+| Aquatico | 12.01.2023 | Simulation, Strategy | [s.team/a/1812300](https://s.team/a/1812300) |
+| Gedonia | 14.10.2022 | RPG | [s.team/a/1114220](https://s.team/a/1114220) |
+| Strange Horticulture | 21.01.2022 | Adventure, Indie, Simulation | [s.team/a/1574580](https://s.team/a/1574580) |
+| Depersonalization | 08.08.2024 | Adventure, Casual, Indie, RPG, Strategy | [s.team/a/1477070](https://s.team/a/1477070) |
+| Railway Empire 2 | 25.05.2023 | Simulation, Strategy | [s.team/a/1644320](https://s.team/a/1644320) |
+| USC: Counterforce | 18.07.2024 | Indie, RPG, Strategy | [s.team/a/1574870](https://s.team/a/1574870) |
+| Drakkar Crew | 28.06.2024 | Action, Adventure, Indie, RPG | [s.team/a/879050](https://s.team/a/879050) |
+| Caravan SandWitch | 12.09.2024 | Adventure, Casual, Indie | [s.team/a/1582650](https://s.team/a/1582650) |
+| CARRION | 23.07.2020 | Action, Adventure, Indie | [s.team/a/953490](https://s.team/a/953490) |
+| Kenshi | 06.12.2018 | Action, Indie, RPG, Simulation, Strategy | [s.team/a/233860](https://s.team/a/233860) |
+| Yes, Your Grace | 06.03.2020 | Adventure, Casual, Indie, RPG, Simulation, Strategy | [s.team/a/1115690](https://s.team/a/1115690) |
+| Everafter Falls | 20.06.2024 | Action, Adventure, Casual, Indie, RPG, Simulation | [s.team/a/1416960](https://s.team/a/1416960) |
+| Hollow Island | 29.01.2020 | Indie | [s.team/a/1185820](https://s.team/a/1185820) |
+| Черная Книга | 10.08.2021 | Adventure, Indie, RPG, Strategy | [s.team/a/1138660](https://s.team/a/1138660) |
+| Esports Godfather | 23.05.2024 | Casual, Indie, RPG, Simulation, Sports, Strategy | [s.team/a/1278540](https://s.team/a/1278540) |
+| Cuisineer | 09.11.2023 | Action, Adventure, Casual, Indie, RPG, Simulation | [s.team/a/1963570](https://s.team/a/1963570) |
+| VENARI - Escape Room Adventure | 14.06.2024 | Adventure, Indie | [s.team/a/3018700](https://s.team/a/3018700) |
+| Deathbound | 08.08.2024 | Action, Adventure, Indie, RPG | [s.team/a/1277130](https://s.team/a/1277130) |
+| Of Blades & Tails | 09.11.2023 | Adventure, Indie, RPG, Strategy | [s.team/a/1768780](https://s.team/a/1768780) |
+| Slasher's Keep | 19.11.2020 | Action, Indie, RPG | [s.team/a/598060](https://s.team/a/598060) |
+| Power of Ten | 11.01.2023 | Action, Indie | [s.team/a/1319550](https://s.team/a/1319550) |
+| Children of Silentown | 11.01.2023 | Adventure, Indie | [s.team/a/1108000](https://s.team/a/1108000) |
+| Chaos Galaxy 2 | 05.01.2023 | Indie, RPG, Simulation, Strategy | [s.team/a/1537910](https://s.team/a/1537910) |
+| Remains | 08.06.2021 | Action, Adventure, Indie, Simulation, Early Access | [s.team/a/1309820](https://s.team/a/1309820) |
+| Chained Echoes | 08.12.2022 | Indie, RPG | [s.team/a/1229240](https://s.team/a/1229240) |
+| Gaia Beyond | 20.08.2020 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/788630](https://s.team/a/788630) |
+| Iratus: Lord of the Dead | 23.04.2020 | Indie, RPG, Strategy | [s.team/a/807120](https://s.team/a/807120) |
+| Lobotomy Corporation \| Monster Management Simulation | 09.04.2018 | Indie, Simulation | [s.team/a/568220](https://s.team/a/568220) |
+| Ashes of the Union | 23.07.2024 | Action, Indie, Simulation | [s.team/a/3091390](https://s.team/a/3091390) |
+| Necrosmith | 13.07.2022 | Adventure, Indie, Simulation, Strategy | [s.team/a/1949190](https://s.team/a/1949190) |
+| Искатель артефактов | 26.07.2024 | Action, Adventure, Indie, RPG | [s.team/a/3054610](https://s.team/a/3054610) |
+| Shadows of Forbidden Gods | 15.07.2023 | Simulation, Strategy | [s.team/a/1741640](https://s.team/a/1741640) |
+| Terra Randoma | 23.05.2024 | Indie, RPG | [s.team/a/1120400](https://s.team/a/1120400) |
+| My Little Universe | 05.10.2023 | Action, Adventure, Casual, Simulation | [s.team/a/2328750](https://s.team/a/2328750) |
+| Grim Realms | 16.03.2024 | Indie, Simulation, Strategy | [s.team/a/1522280](https://s.team/a/1522280) |
+| Balatro | 20.02.2024 | Casual, Indie, Strategy | [s.team/a/2379780](https://s.team/a/2379780) |
+| The Universim | 22.01.2024 | Indie, Simulation, Strategy | [s.team/a/352720](https://s.team/a/352720) |
+| Planet Centauri | 03.06.2016 | Action, Adventure, Indie, RPG | [s.team/a/385380](https://s.team/a/385380) |
+| Coromon | 31.03.2022 | Adventure, Indie, RPG, Strategy | [s.team/a/1218210](https://s.team/a/1218210) |
+| 20 Minutes Till Dawn | 08.06.2023 | Action, Adventure, Casual, Indie, Strategy | [s.team/a/1966900](https://s.team/a/1966900) |
+| Shogun Showdown | 05.09.2024 | Indie, RPG, Strategy | [s.team/a/2084000](https://s.team/a/2084000) |
+| Crystal Project | 31.03.2022 | Adventure, Indie, RPG, Strategy | [s.team/a/1637730](https://s.team/a/1637730) |
+| Little Witch in the Woods | 14.09.2025 | Adventure, Casual, Indie, RPG, Simulation | [s.team/a/1594940](https://s.team/a/1594940) |
+| Citizen Sleeper | 05.05.2022 | Adventure, Indie, RPG | [s.team/a/1578650](https://s.team/a/1578650) |
+| Swarm Grinder | 22.04.2024 | Action, Adventure, Indie | [s.team/a/1375900](https://s.team/a/1375900) |
+| Megaloot | 30.08.2024 | Casual, Indie, RPG, Strategy | [s.team/a/2440380](https://s.team/a/2440380) |
+| Heretic's Fork | 13.09.2023 | Action, Casual, Indie, Strategy | [s.team/a/2181610](https://s.team/a/2181610) |
+| Roots of Pacha | 25.04.2023 | Indie, RPG, Simulation | [s.team/a/1245560](https://s.team/a/1245560) |
+| Chrono Ark | 02.05.2024 | Adventure, Indie, RPG, Strategy | [s.team/a/1188930](https://s.team/a/1188930) |
+| The Pegasus Expedition | 20.06.2023 | Indie, Simulation, Strategy | [s.team/a/1521070](https://s.team/a/1521070) |
+| Realms of Magic | 20.07.2022 | Action, Adventure, Indie, RPG | [s.team/a/490280](https://s.team/a/490280) |
+| Cryptmaster | 09.05.2024 | Adventure, Indie, RPG | [s.team/a/1885110](https://s.team/a/1885110) |
+| Turnip Boy Robs a Bank | 18.01.2024 | Action, Adventure, Indie | [s.team/a/2097230](https://s.team/a/2097230) |
+| The Colonists | 24.10.2018 | Indie, Strategy | [s.team/a/677340](https://s.team/a/677340) |
+| BROK the InvestiGator | 26.08.2022 | Action, Adventure, Indie, RPG | [s.team/a/949480](https://s.team/a/949480) |
+| The Dark Prophecy | 28.02.2022 | Adventure, Indie | [s.team/a/1565680](https://s.team/a/1565680) |
+| Wall World | 05.04.2023 | Action, Adventure, Indie, Strategy | [s.team/a/2187290](https://s.team/a/2187290) |
+| Chronicon | 21.08.2020 | Action, Adventure, Indie, RPG | [s.team/a/375480](https://s.team/a/375480) |
+| Halls of Torment | 24.09.2024 | Action, Indie, RPG | [s.team/a/2218750](https://s.team/a/2218750) |
+| God Of Weapons | 12.09.2023 | Action, Casual, Indie, RPG | [s.team/a/2342950](https://s.team/a/2342950) |
+| Below the Stone | 17.11.2026 | Action, Adventure, Indie, RPG, Simulation, Sports | [s.team/a/1170230](https://s.team/a/1170230) |
+| Satellite Odyssey: Prologue | 30.08.2024 | Adventure, Indie | [s.team/a/2579270](https://s.team/a/2579270) |
+| Jalopy | 28.03.2018 | Adventure, Indie, Simulation | [s.team/a/446020](https://s.team/a/446020) |
+| FAR: Lone Sails | 17.05.2018 | Action, Adventure, Indie | [s.team/a/609320](https://s.team/a/609320) |
+| Creepy Tale 2 | 16.07.2021 | Adventure, Indie | [s.team/a/1550510](https://s.team/a/1550510) |
+| The Wandering Village | 17.07.2025 | Simulation, Strategy | [s.team/a/1121640](https://s.team/a/1121640) |
+| Paleon | 27.10.2023 | Indie, Simulation | [s.team/a/1554220](https://s.team/a/1554220) |
+| Ion Fury | 15.08.2019 | Action, Indie | [s.team/a/562860](https://s.team/a/562860) |
+| Trillion: God of Destruction | 07.11.2016 | RPG, Strategy | [s.team/a/451780](https://s.team/a/451780) |
+| Fear & Hunger | 21.01.2019 | Adventure, Indie, RPG | [s.team/a/1002300](https://s.team/a/1002300) |
+| Fear & Hunger 2: Termina | 09.12.2022 | Indie, RPG | [s.team/a/2171440](https://s.team/a/2171440) |
+| Star Explorers | 08.05.2018 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/502720](https://s.team/a/502720) |
+| MewnBase | 30.10.2023 | Casual, Indie, Simulation | [s.team/a/743130](https://s.team/a/743130) |
+| Alina of the Arena | 13.10.2022 | Indie, Strategy | [s.team/a/1668690](https://s.team/a/1668690) |
+| Death Must Die | 14.11.2023 | Action, Casual, Indie, RPG, Early Access | [s.team/a/2334730](https://s.team/a/2334730) |
+| Evolution of Ages: Settlements | 02.02.2018 | Indie, RPG, Simulation, Strategy | [s.team/a/704640](https://s.team/a/704640) |
+| Castle Of Alchemists | 10.04.2025 | Action, Indie, Strategy | [s.team/a/1724770](https://s.team/a/1724770) |
+| Production Line : Car factory simulation | 07.03.2019 | Indie, Simulation, Strategy | [s.team/a/591370](https://s.team/a/591370) |
+| Rail Route | 22.02.2024 | Casual, Indie, Simulation, Strategy | [s.team/a/1124180](https://s.team/a/1124180) |
+| The Tenants | 25.03.2021 | Casual, Indie, Simulation | [s.team/a/1009560](https://s.team/a/1009560) |
+| The Wratch's Den | 17.08.2023 | Indie, Simulation, Strategy | [s.team/a/1820470](https://s.team/a/1820470) |
+| Фронтовой Кризис | 14.08.2024 | Strategy | [s.team/a/3139620](https://s.team/a/3139620) |
+| The Signal State | 23.09.2021 | Simulation | [s.team/a/1577620](https://s.team/a/1577620) |
+| Warsim: The Realm of Aslona | 20.12.2022 | Indie, RPG, Simulation, Strategy | [s.team/a/659540](https://s.team/a/659540) |
+| Sovereign Syndicate | 15.01.2024 | RPG | [s.team/a/1674920](https://s.team/a/1674920) |
+| COCOON | 29.09.2023 | Adventure, Indie | [s.team/a/1497440](https://s.team/a/1497440) |
+| Wildmender | 28.09.2023 | Adventure, Indie, Simulation, Strategy | [s.team/a/1599330](https://s.team/a/1599330) |
+| Heads Will Roll: Reforged | 04.10.2023 | RPG | [s.team/a/687800](https://s.team/a/687800) |
+| The Night is Grey | 05.01.2024 | Adventure, Casual, Indie | [s.team/a/1281490](https://s.team/a/1281490) |
+| Dark Bestiary | 12.07.2020 | Indie, RPG | [s.team/a/1020730](https://s.team/a/1020730) |
+| Dredgers | 23.10.2019 | Indie, RPG | [s.team/a/1112930](https://s.team/a/1112930) |
+| Keplerth | 23.05.2022 | Adventure, Casual, Indie, RPG, Simulation | [s.team/a/747200](https://s.team/a/747200) |
+| Keylocker \| Turn Based Cyberpunk Action | 18.09.2024 | Adventure, Indie, RPG | [s.team/a/1325040](https://s.team/a/1325040) |
+| Wildfrost | 12.04.2023 | Indie, Strategy | [s.team/a/1811990](https://s.team/a/1811990) |
+| while True: learn() | 17.01.2019 | Indie, Simulation | [s.team/a/619150](https://s.team/a/619150) |
+| Rift Wizard | 01.09.2021 | Indie, RPG, Strategy | [s.team/a/1271280](https://s.team/a/1271280) |
+| MOLEK-SYNTEZ | 19.11.2019 | Indie, Simulation | [s.team/a/1168880](https://s.team/a/1168880) |
+| Protolife | 15.06.2018 | Indie, Strategy | [s.team/a/809440](https://s.team/a/809440) |
+| Microcivilization | 22.01.2026 | Indie, Strategy | [s.team/a/1822550](https://s.team/a/1822550) |
+| Brutal Orchestra | 17.12.2021 | Action, Adventure, Casual, Indie, RPG, Strategy | [s.team/a/1734320](https://s.team/a/1734320) |
+| The Last Hex | 13.12.2021 | Indie, RPG, Strategy | [s.team/a/891370](https://s.team/a/891370) |
+| Netherguild | 27.03.2023 | Indie, RPG, Strategy, Early Access | [s.team/a/1464220](https://s.team/a/1464220) |
+| Roadwarden | 12.09.2022 | Adventure, Indie, RPG | [s.team/a/1155970](https://s.team/a/1155970) |
+| Remyadry | 09.07.2018 | Indie, RPG | [s.team/a/867490](https://s.team/a/867490) |
+| Boxes: Lost Fragments | 01.02.2024 | Adventure, Casual, Indie | [s.team/a/2019810](https://s.team/a/2019810) |
+| Potion Craft: Alchemist Simulator | 13.12.2022 | Indie, Simulation | [s.team/a/1210320](https://s.team/a/1210320) |
+| Melvor Idle | 18.11.2021 | Adventure, Casual, Indie, RPG | [s.team/a/1267910](https://s.team/a/1267910) |
+| Midnight Protocol | 13.10.2021 | Action, Adventure, Indie, RPG, Strategy | [s.team/a/1162700](https://s.team/a/1162700) |
+| Glass Masquerade 3: Honeylines | 30.05.2023 | Casual, Indie | [s.team/a/1536980](https://s.team/a/1536980) |
+| Athanasy | 13.04.2022 | Casual, Indie | [s.team/a/1769320](https://s.team/a/1769320) |
+| Nelo | 20.11.2017 | Action, Indie, Early Access | [s.team/a/537000](https://s.team/a/537000) |
+| ZERO PROTOCOL | 26.09.2024 | Action, Adventure | [s.team/a/2840250](https://s.team/a/2840250) |
+| 9th Dawn Remake | 25.09.2024 | Action, Adventure, RPG | [s.team/a/1550180](https://s.team/a/1550180) |
+| Pumpkin Jack | 23.10.2020 | Action, Adventure, Indie | [s.team/a/1186640](https://s.team/a/1186640) |
+| Smalland: Survive the Wilds | 15.02.2024 | Action, Adventure, Indie, RPG | [s.team/a/768200](https://s.team/a/768200) |
+| Breachway | 26.09.2024 | RPG, Simulation, Strategy, Early Access | [s.team/a/2118810](https://s.team/a/2118810) |
+| Intrusion 2 | 11.09.2012 | Action, Indie | [s.team/a/214970](https://s.team/a/214970) |
+| Archean | 16.05.2024 | Indie, Simulation, Early Access | [s.team/a/2941660](https://s.team/a/2941660) |
+| Selfloss | 05.09.2024 | Action, Adventure, Indie, RPG | [s.team/a/1086620](https://s.team/a/1086620) |
+| Airship: Kingdoms Adrift | 21.09.2023 | Action, Adventure, RPG, Simulation, Strategy | [s.team/a/1597310](https://s.team/a/1597310) |
+| Toy Tactics | 19.09.2024 | Action, Strategy | [s.team/a/1772530](https://s.team/a/1772530) |
+| Cataclismo | 20.03.2025 | Simulation, Strategy | [s.team/a/1422440](https://s.team/a/1422440) |
+| Rogue Voltage | 01.05.2026 | Indie, RPG, Simulation, Strategy | [s.team/a/1494560](https://s.team/a/1494560) |
+| Geneforge 5: Overthrow | 01.11.2008 | Strategy, RPG, Indie | [s.team/a/201010](https://s.team/a/201010) |
+| TFC: The Fertile Crescent | 13.06.2024 | Strategy | [s.team/a/1674820](https://s.team/a/1674820) |
+| Dungeons & Degenerate Gamblers | 08.08.2024 | Casual, Indie, RPG, Strategy | [s.team/a/2400510](https://s.team/a/2400510) |
+| Bots Are Stupid | 15.12.2022 | Casual, Indie | [s.team/a/1578160](https://s.team/a/1578160) |
+| Hexarchy | 19.10.2023 | Indie, Simulation, Strategy | [s.team/a/1356810](https://s.team/a/1356810) |
+| Abalon: Roguelike Tactics CCG | 11.05.2023 | Adventure, Indie, RPG, Strategy | [s.team/a/1681840](https://s.team/a/1681840) |
+| Precipice | 01.05.2019 | Indie, Simulation, Strategy | [s.team/a/951670](https://s.team/a/951670) |
+| Hedon Bloodrite | 16.05.2019 | Action, Adventure, Indie, RPG | [s.team/a/1072150](https://s.team/a/1072150) |
+| Squad | 23.09.2020 | Action, Indie, Massively Multiplayer, Strategy | [s.team/a/393380](https://s.team/a/393380) |
+| MEMORIAPOLIS | 30.04.2025 | Indie, Simulation, Strategy | [s.team/a/2228280](https://s.team/a/2228280) |
+| Sir Whoopass™: Immortal Death | 18.08.2022 | Action, Adventure, Indie, RPG | [s.team/a/1240590](https://s.team/a/1240590) |
+| Echo Point Nova | 24.09.2024 | Action, Adventure, Indie | [s.team/a/1836730](https://s.team/a/1836730) |
+| RUINER | 26.09.2017 | Action, Indie | [s.team/a/464060](https://s.team/a/464060) |
+| Axon TD: Uprising - Tower Defense | 27.09.2024 | Indie, Strategy | [s.team/a/2296550](https://s.team/a/2296550) |
+| Soulmask | 09.04.2026 | Adventure, Indie, RPG, Simulation | [s.team/a/2646460](https://s.team/a/2646460) |
+| NEBULOUS: Fleet Command | 11.02.2022 | Simulation, Strategy, Early Access | [s.team/a/887570](https://s.team/a/887570) |
+| Hands of Necromancy | 20.06.2022 | Action, Indie | [s.team/a/1898610](https://s.team/a/1898610) |
+| Hands of Necromancy II | 16.09.2024 | Action, Indie | [s.team/a/2706450](https://s.team/a/2706450) |
+| Dyson Sphere Program | 20.01.2021 | Indie, Simulation, Strategy, Early Access | [s.team/a/1366540](https://s.team/a/1366540) |
+| Dwarven Realms | 27.09.2024 | — | [s.team/a/2015240](https://s.team/a/2015240) |
+| Prison City | 28.08.2023 | Action, Adventure, Indie | [s.team/a/2179860](https://s.team/a/2179860) |
+| Nordic Ashes: Survivors of Ragnarok | 26.04.2024 | Action, Adventure, Casual, Indie, RPG, Strategy | [s.team/a/2068280](https://s.team/a/2068280) |
+| Dice & Fold | 24.06.2024 | Casual, Indie, RPG, Strategy | [s.team/a/2693930](https://s.team/a/2693930) |
+| Vagante | 21.02.2018 | Action, Adventure, Indie, RPG | [s.team/a/323220](https://s.team/a/323220) |
+| Cardboard Town | 18.08.2023 | Casual, Indie, Simulation, Strategy | [s.team/a/2198070](https://s.team/a/2198070) |
+| Mouthwashing | 26.09.2024 | Adventure, Indie | [s.team/a/2475490](https://s.team/a/2475490) |
+| Dale & Dawson Stationery Supplies | 30.08.2024 | Casual, RPG, Strategy | [s.team/a/2920570](https://s.team/a/2920570) |
+| Realm of Ink | 26.05.2026 | Action, Adventure, Indie, RPG | [s.team/a/2597080](https://s.team/a/2597080) |
+| The Forever Winter | 24.09.2024 | Action, Early Access | [s.team/a/2828860](https://s.team/a/2828860) |
+| It Takes Two | 25.03.2021 | Action, Adventure | [s.team/a/1426210](https://s.team/a/1426210) |
+| Knights And Bikes | 26.08.2019 | Action, Adventure, Indie | [s.team/a/592480](https://s.team/a/592480) |
+| Super Bunny Man | 16.05.2023 | Action, Indie | [s.team/a/673750](https://s.team/a/673750) |
+| BADLAND: Game of the Year Edition | 26.05.2015 | Action, Adventure, Indie | [s.team/a/269670](https://s.team/a/269670) |
+| Full Metal Furies | 17.01.2018 | Action, Adventure, Indie, RPG | [s.team/a/416600](https://s.team/a/416600) |
+| Astral Ascent | 14.11.2023 | Action, Adventure, Indie | [s.team/a/1280930](https://s.team/a/1280930) |
+| Never Alone (Kisima Ingitchuna) | 18.11.2014 | Action, Adventure, Casual, Indie | [s.team/a/295790](https://s.team/a/295790) |
+| 39 Days to Mars | 25.04.2018 | Adventure, Indie | [s.team/a/504920](https://s.team/a/504920) |
+| Rocketbirds: Hardboiled Chicken | 15.10.2012 | Adventure, Indie | [s.team/a/215510](https://s.team/a/215510) |
+| Steredenn: Binary Stars | 01.10.2015 | Action, Indie | [s.team/a/347160](https://s.team/a/347160) |
+| Bloodstained: Ritual of the Night | 18.06.2019 | Action, Adventure, RPG | [s.team/a/692850](https://s.team/a/692850) |
+| The Spell Brigade | 29.04.2026 | Action, Casual, Indie | [s.team/a/2904000](https://s.team/a/2904000) |
+| Rogue : Genesia | 07.03.2025 | Action, Casual, RPG, Strategy | [s.team/a/2067920](https://s.team/a/2067920) |
+| Motordoom | 02.08.2024 | Action, Indie, Sports | [s.team/a/1894720](https://s.team/a/1894720) |
+| Whisker Squadron: Survivor | 21.02.2025 | Action, Adventure, Indie | [s.team/a/2140100](https://s.team/a/2140100) |
+| Paint the Town Red | 29.07.2021 | Action, Indie | [s.team/a/337320](https://s.team/a/337320) |
+| Immortal Redneck | 25.04.2017 | Action, Indie | [s.team/a/595140](https://s.team/a/595140) |
+| Streets of Rogue | 12.07.2019 | Action, Adventure, Indie, RPG | [s.team/a/512900](https://s.team/a/512900) |
+| For The King | 19.04.2018 | Adventure, Indie, RPG, Strategy | [s.team/a/527230](https://s.team/a/527230) |
+| For The King II | 02.11.2023 | Adventure, Indie, RPG, Strategy | [s.team/a/1676840](https://s.team/a/1676840) |
+| Psycho Starship Rampage | 28.09.2015 | Action, Indie | [s.team/a/386560](https://s.team/a/386560) |
+| Dungeons of Hinterberg | 18.07.2024 | Action, Adventure, Indie, RPG | [s.team/a/1983260](https://s.team/a/1983260) |
+| The Ascent | 29.07.2021 | Action, Adventure, Indie, RPG | [s.team/a/979690](https://s.team/a/979690) |
+| CrossCode | 20.09.2018 | Action, Adventure, Indie, RPG | [s.team/a/368340](https://s.team/a/368340) |
+| Rusted Warfare - RTS | 14.07.2017 | Indie, Strategy | [s.team/a/647960](https://s.team/a/647960) |
+| Ara Fell: Enhanced Edition | 02.06.2016 | Action, Adventure, Casual, Indie, RPG | [s.team/a/440540](https://s.team/a/440540) |
+| Iron Meat | 25.09.2024 | Action | [s.team/a/1157740](https://s.team/a/1157740) |
+| Preserve | 15.05.2025 | Casual, Indie | [s.team/a/2109270](https://s.team/a/2109270) |
+| Abathor | 25.07.2024 | Action, Adventure, Indie | [s.team/a/2295610](https://s.team/a/2295610) |
+| Dungeon Tycoon | 25.09.2024 | Simulation, Strategy | [s.team/a/2400770](https://s.team/a/2400770) |
+| SKALD: Against the Black Priory | 30.05.2024 | Indie, RPG | [s.team/a/1069160](https://s.team/a/1069160) |
+| Tenebris: Terra Incognita | 14.09.2026 | Adventure, Indie, RPG, Strategy | [s.team/a/2280060](https://s.team/a/2280060) |
+| Star Renegades | 08.09.2020 | Action, Indie, RPG, Simulation, Strategy | [s.team/a/651670](https://s.team/a/651670) |
+| Thyria | 30.09.2024 | Indie, RPG | [s.team/a/1608590](https://s.team/a/1608590) |
+| Oxygen | 07.04.2023 | Indie, Simulation, Strategy | [s.team/a/2061430](https://s.team/a/2061430) |
+| Ale & Tale Tavern | 05.09.2024 | Action, Adventure, Casual, Indie, Simulation | [s.team/a/2683150](https://s.team/a/2683150) |
+| Epic Battle Fantasy 5 | 30.11.2018 | Adventure, RPG, Strategy | [s.team/a/432350](https://s.team/a/432350) |
+| Felvidek | 29.03.2024 | Indie, RPG | [s.team/a/2299900](https://s.team/a/2299900) |
+| Shadows Over Loathing | 11.11.2022 | Adventure, Indie, RPG | [s.team/a/1939160](https://s.team/a/1939160) |
+| OneShot: World Machine Edition | 30.09.2024 | Adventure, Casual, Indie | [s.team/a/2915460](https://s.team/a/2915460) |
+| Fell Seal: Arbiter's Mark | 30.04.2019 | Indie, RPG, Strategy | [s.team/a/699170](https://s.team/a/699170) |
+| Endling - Extinction is Forever | 19.07.2022 | Adventure, Indie, Simulation | [s.team/a/898890](https://s.team/a/898890) |
+| Indivisible | 08.10.2019 | Action, Indie, RPG | [s.team/a/421170](https://s.team/a/421170) |
+| Gaiadon: Eternal Quest | 01.07.2024 | Adventure, Casual, Indie, RPG, Simulation, Early Access | [s.team/a/3000030](https://s.team/a/3000030) |
+| Zoria: Age of Shattering | 07.03.2024 | Adventure, Indie, RPG, Strategy | [s.team/a/1159090](https://s.team/a/1159090) |
+| Exographer | 26.09.2024 | Action, Adventure | [s.team/a/2834320](https://s.team/a/2834320) |
+| Anomalous | 22.09.2024 | Action, Indie | [s.team/a/1435970](https://s.team/a/1435970) |
+| РЫЦАРЬ БЕЗДНЫ | 02.10.2024 | Action | [s.team/a/2694420](https://s.team/a/2694420) |
+| Gnomes and Knights | 03.10.2024 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/3107880](https://s.team/a/3107880) |
+| Liar's Bar | 02.10.2024 | Casual, Indie, Simulation, Strategy, Early Access | [s.team/a/3097560](https://s.team/a/3097560) |
+| Nodebuster | 13.08.2024 | Casual, Indie, Simulation, Strategy | [s.team/a/3107330](https://s.team/a/3107330) |
+| Voids Vigil | 10.03.2025 | Action, Indie | [s.team/a/2738940](https://s.team/a/2738940) |
+| Ex Vitro | 31.01.2024 | Action, Adventure, Indie, Free To Play | [s.team/a/2425580](https://s.team/a/2425580) |
+| The Citadel | 05.08.2020 | Action, Casual, Indie | [s.team/a/1378290](https://s.team/a/1378290) |
+| Old Market Simulator | 03.10.2024 | Simulation | [s.team/a/2878420](https://s.team/a/2878420) |
+| Flight Of Nova | 31.05.2022 | Simulation, Early Access | [s.team/a/1069190](https://s.team/a/1069190) |
+| Logic World | 22.10.2021 | Casual, Indie, Simulation, Free To Play, Early Access | [s.team/a/1054340](https://s.team/a/1054340) |
+| shapez 2 - Factory | 23.04.2026 | Casual, Indie, Simulation, Strategy | [s.team/a/2162800](https://s.team/a/2162800) |
+| Usurper | 09.09.2024 | Strategy | [s.team/a/2347280](https://s.team/a/2347280) |
+| Rack and Slay | 27.05.2024 | Indie, RPG, Strategy | [s.team/a/2311990](https://s.team/a/2311990) |
+| Crawl Tactics | 08.12.2022 | Casual, Indie, RPG, Strategy | [s.team/a/1290750](https://s.team/a/1290750) |
+| Mortal Glory 2 | 04.03.2024 | Indie, RPG, Simulation, Strategy | [s.team/a/2216660](https://s.team/a/2216660) |
+| Moonlighter | 29.05.2018 | Action, Adventure, Casual, Indie, Massively Multiplayer, RPG, Simulation, Free To Play | [s.team/a/606150](https://s.team/a/606150) |
+| Creatures of Ava | 07.08.2024 | Action, Adventure, Indie | [s.team/a/2304440](https://s.team/a/2304440) |
+| Subterrain: Mines of Titan | 12.03.2024 | Indie, RPG | [s.team/a/1573100](https://s.team/a/1573100) |
+| магическое ремесло Magicraft | 01.11.2024 | Action, Adventure, Indie, RPG | [s.team/a/2103140](https://s.team/a/2103140) |
+| Diplomacy is Not an Option | 04.10.2024 | Action, Adventure, Casual, Indie, Simulation, Strategy | [s.team/a/1272320](https://s.team/a/1272320) |
+| Guardians of the Sanctree | 03.10.2024 | Action, Adventure, Indie, Simulation, Strategy | [s.team/a/2512930](https://s.team/a/2512930) |
+| Lucky Tower Ultimate | 16.04.2026 | Action, Adventure, Indie, RPG | [s.team/a/1700270](https://s.team/a/1700270) |
+| Kingdom Eighties | 26.06.2023 | Action, Strategy | [s.team/a/1956040](https://s.team/a/1956040) |
+| Necroking | 04.09.2024 | Adventure, Indie, Strategy | [s.team/a/2852980](https://s.team/a/2852980) |
+| They Always Run | 20.10.2021 | Action, Adventure | [s.team/a/1585440](https://s.team/a/1585440) |
+| Lost Ruins | 13.05.2021 | Action, Adventure, Indie | [s.team/a/1306630](https://s.team/a/1306630) |
+| The Coma 2: Vicious Sisters | 28.01.2020 | Action, Adventure, Indie | [s.team/a/1045720](https://s.team/a/1045720) |
+| Earth Atlantis | 29.01.2019 | Action, Indie | [s.team/a/997030](https://s.team/a/997030) |
+| Valfaris | 10.10.2019 | Action, Indie | [s.team/a/600130](https://s.team/a/600130) |
+| Drova - Forsaken Kin | 15.10.2024 | Action, Adventure, Indie, RPG | [s.team/a/1585180](https://s.team/a/1585180) |
+| Simutrans | 24.05.2016 | Simulation, Strategy, Free To Play | [s.team/a/434520](https://s.team/a/434520) |
+| 沦陷 | 20.10.2024 | Action, Adventure, Indie, RPG, Simulation, Strategy, Free To Play | [s.team/a/2705230](https://s.team/a/2705230) |
+| Citadelum | 17.10.2024 | Indie, Simulation, Strategy | [s.team/a/2603020](https://s.team/a/2603020) |
+| Metal Queen Dungeon | 15.07.2024 | Indie, Strategy | [s.team/a/2971360](https://s.team/a/2971360) |
+| Stuck In Time | 09.12.2021 | Adventure, Indie, RPG | [s.team/a/1814010](https://s.team/a/1814010) |
+| Killing Time: Resurrected | 17.10.2024 | Action | [s.team/a/1733170](https://s.team/a/1733170) |
+| It's Only Money | 21.10.2024 | Action, Indie, RPG, Simulation | [s.team/a/1415220](https://s.team/a/1415220) |
+| Speedollama | 21.10.2024 | Action, Adventure, Indie | [s.team/a/2571500](https://s.team/a/2571500) |
+| Age of History 3 | 23.10.2024 | Simulation, Strategy | [s.team/a/2772750](https://s.team/a/2772750) |
+| Rivals of Aether II | 23.10.2024 | Action, Indie | [s.team/a/2217000](https://s.team/a/2217000) |
+| While We Wait Here | 23.10.2024 | Adventure, Casual, Simulation | [s.team/a/2213120](https://s.team/a/2213120) |
+| Awaken - Astral Blade | 22.10.2024 | Action, Adventure, Indie, RPG, Strategy | [s.team/a/1716310](https://s.team/a/1716310) |
+| The Axis Unseen | 22.10.2024 | Action, Indie, RPG, Simulation | [s.team/a/1807810](https://s.team/a/1807810) |
+| Worshippers of Cthulhu | 22.05.2025 | Simulation, Strategy | [s.team/a/2807150](https://s.team/a/2807150) |
+| Voidwrought | 24.10.2024 | Action, Adventure, Indie | [s.team/a/2014550](https://s.team/a/2014550) |
+| Orebound | 24.10.2024 | Action, Adventure, Casual, Indie, Massively Multiplayer, Simulation, Early Access | [s.team/a/2467810](https://s.team/a/2467810) |
+| PRIM | 23.10.2024 | Adventure | [s.team/a/1510470](https://s.team/a/1510470) |
+| The Black Grimoire: Cursebreaker | 27.10.2024 | Adventure, Indie, RPG | [s.team/a/1189290](https://s.team/a/1189290) |
+| Banishers: Ghosts of New Eden | 12.02.2024 | Action, Adventure, RPG | [s.team/a/1493640](https://s.team/a/1493640) |
+| Forgive Me Father 2 | 24.10.2024 | Action, Indie | [s.team/a/2272250](https://s.team/a/2272250) |
+| [REDACTED] | 27.10.2024 | Action | [s.team/a/2229940](https://s.team/a/2229940) |
+| Psychopomp GOLD | 24.10.2024 | Action, Adventure | [s.team/a/3243190](https://s.team/a/3243190) |
+| Devilated | 28.10.2024 | Action, Adventure, Casual, Indie, RPG | [s.team/a/570950](https://s.team/a/570950) |
+| Shadows of the Damned: Hella Remastered | 30.10.2024 | Action, Adventure | [s.team/a/2535440](https://s.team/a/2535440) |
+| Bad 2 Bad: Apocalypse | 29.10.2024 | Action, Indie, RPG | [s.team/a/2782610](https://s.team/a/2782610) |
+| Mirthwood | 06.11.2024 | RPG, Simulation | [s.team/a/2272900](https://s.team/a/2272900) |
+| Dustland Delivery | 05.11.2024 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/2943280](https://s.team/a/2943280) |
+| Slitterhead | 08.11.2024 | Action, Adventure | [s.team/a/2631250](https://s.team/a/2631250) |
+| Dollmare | 24.10.2024 | Adventure, Indie, Simulation | [s.team/a/2793710](https://s.team/a/2793710) |
+| Everholm | 11.11.2024 | Casual, Indie, RPG | [s.team/a/2312520](https://s.team/a/2312520) |
+| Dishwashing Simulator | 03.04.2024 | Simulation | [s.team/a/2747780](https://s.team/a/2747780) |
+| The Killing Antidote | 05.10.2024 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/2254890](https://s.team/a/2254890) |
+| Is this Game Trying to Kill Me? | 12.11.2024 | Action, Adventure, Indie | [s.team/a/2658470](https://s.team/a/2658470) |
+| Songs of Silence | 13.11.2024 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/2195410](https://s.team/a/2195410) |
+| The Rise of the Golden Idol | 12.11.2024 | Adventure, Indie | [s.team/a/2716400](https://s.team/a/2716400) |
+| I Am Future: Cozy Apocalypse Survival | 13.11.2024 | Indie, RPG, Simulation | [s.team/a/1658040](https://s.team/a/1658040) |
+| Bonesaw | 05.03.2025 | Indie, Strategy | [s.team/a/1586860](https://s.team/a/1586860) |
+| Catizens | 14.11.2024 | Casual, Indie, Simulation, Strategy | [s.team/a/957660](https://s.team/a/957660) |
+| Heroes of Science and Fiction | 17.03.2026 | Indie, RPG, Strategy | [s.team/a/2147380](https://s.team/a/2147380) |
+| Сатурн | 15.11.2024 | RPG, Free To Play | [s.team/a/2742840](https://s.team/a/2742840) |
+| ZEPHON | 08.11.2024 | RPG, Strategy | [s.team/a/1481170](https://s.team/a/1481170) |
+| Bioweaver | 15.11.2024 | Indie, RPG, Strategy | [s.team/a/3177970](https://s.team/a/3177970) |
+| THRESHOLD | 19.11.2024 | Adventure, Indie | [s.team/a/2580020](https://s.team/a/2580020) |
+| Trainee Death Simulator | 12.11.2024 | Indie, RPG, Simulation, Strategy | [s.team/a/3188550](https://s.team/a/3188550) |
+| Luma Island | 20.11.2024 | Adventure, Casual, Indie, RPG, Simulation | [s.team/a/2408820](https://s.team/a/2408820) |
+| ICBM: Escalation | 21.11.2024 | Strategy | [s.team/a/2647680](https://s.team/a/2647680) |
+| Sin Slayers: Reign of The 8th | 25.11.2024 | Adventure, Indie, RPG, Strategy | [s.team/a/2790000](https://s.team/a/2790000) |
+| Space Architect | 23.11.2024 | Indie, Simulation, Strategy | [s.team/a/1403740](https://s.team/a/1403740) |
+| Nuclear Nightmare | 20.10.2024 | Action, Adventure, Indie, Early Access | [s.team/a/2909110](https://s.team/a/2909110) |
+| Dungeon Clawler | 30.04.2026 | Action, Casual, RPG, Simulation, Strategy | [s.team/a/2356780](https://s.team/a/2356780) |
+| Rotwood | 03.03.2026 | Action, Adventure, RPG | [s.team/a/2015270](https://s.team/a/2015270) |
+| ANTONBLAST | 03.12.2024 | Action, Adventure, Indie | [s.team/a/1887400](https://s.team/a/1887400) |
+| Entropy Survivors | 04.12.2024 | Action, Casual, Indie, RPG | [s.team/a/2602030](https://s.team/a/2602030) |
+| 除邪(CHUXIE) | 28.07.2024 | Action, Adventure | [s.team/a/2969160](https://s.team/a/2969160) |
+| Astrometica | 10.12.2024 | Adventure, Indie, Early Access | [s.team/a/2353250](https://s.team/a/2353250) |
+| Ostranauts | 03.08.2026 | Indie, RPG, Simulation | [s.team/a/1022980](https://s.team/a/1022980) |
+| Connection: The Nightmare Within | 25.10.2024 | Action, Adventure | [s.team/a/2463620](https://s.team/a/2463620) |
+| Legacy of Kain™ Soul Reaver 1&2 Remastered | 10.12.2024 | Action, Adventure | [s.team/a/2521380](https://s.team/a/2521380) |
+| Wild Woods | 09.12.2024 | Action, Casual, Indie, Early Access | [s.team/a/1975580](https://s.team/a/1975580) |
+| Creeper World IXE | 12.12.2024 | Action, Casual, Indie, Simulation, Strategy | [s.team/a/2257010](https://s.team/a/2257010) |
+| Kathy Rain: Director's Cut | 26.10.2021 | Adventure, Indie | [s.team/a/1395030](https://s.team/a/1395030) |
+| Littlewood | 04.08.2020 | Adventure, Casual, Indie, RPG, Simulation | [s.team/a/894940](https://s.team/a/894940) |
+| Voodoo Detective | 24.05.2022 | Adventure | [s.team/a/1740680](https://s.team/a/1740680) |
+| ION Shift | 05.12.2024 | Action, Indie | [s.team/a/2503950](https://s.team/a/2503950) |
+| SULFUR | 28.10.2026 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/2124120](https://s.team/a/2124120) |
+| VOIN | 10.12.2024 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/2464530](https://s.team/a/2464530) |
+| Crypt Custodian | 27.08.2024 | Adventure | [s.team/a/2394650](https://s.team/a/2394650) |
+| Anger Foot | 11.07.2024 | Action, Indie | [s.team/a/1978590](https://s.team/a/1978590) |
+| UNPUNISHED | 09.12.2024 | Adventure, Indie, Simulation | [s.team/a/3307980](https://s.team/a/3307980) |
+| Elin | 01.11.2024 | Indie, RPG, Simulation, Strategy, Early Access | [s.team/a/2135150](https://s.team/a/2135150) |
+| Himno - The Silent Melody | 20.10.2021 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/1079230](https://s.team/a/1079230) |
+| MiSide | 10.12.2024 | Adventure, Indie, RPG, Simulation | [s.team/a/2527500](https://s.team/a/2527500) |
+| The Crust | 10.09.2026 | Simulation, Strategy | [s.team/a/1465470](https://s.team/a/1465470) |
+| Ignited Entry | 11.11.2024 | Adventure, Casual, Indie, Strategy, Free To Play | [s.team/a/3292480](https://s.team/a/3292480) |
+| APICO | 20.05.2022 | Casual, Simulation | [s.team/a/1390190](https://s.team/a/1390190) |
+| Thrive | 26.11.2021 | Casual, Indie, Simulation, Early Access | [s.team/a/1779200](https://s.team/a/1779200) |
+| Глубокое Отчаяние 3 | 22.10.2024 | Action, Adventure, Casual, Indie, RPG, Simulation, Early Access | [s.team/a/2701060](https://s.team/a/2701060) |
+| Project Chemistry | 22.06.2021 | Indie, Simulation | [s.team/a/1270620](https://s.team/a/1270620) |
+| Eden Crafters | 07.05.2026 | Adventure, Indie, Simulation, Strategy | [s.team/a/2570210](https://s.team/a/2570210) |
+| ECHO | 19.09.2017 | Action, Adventure, Indie | [s.team/a/551770](https://s.team/a/551770) |
+| Sniper Killer | 17.10.2024 | Action, Indie | [s.team/a/2389570](https://s.team/a/2389570) |
+| Moving Houses | 01.10.2024 | Casual, Indie, Simulation | [s.team/a/2831060](https://s.team/a/2831060) |
+| Tunnet | 01.12.2023 | Adventure, Indie | [s.team/a/2286390](https://s.team/a/2286390) |
+| Песнь Копья | 10.10.2024 | Adventure, Indie, RPG, Strategy, Early Access | [s.team/a/2103510](https://s.team/a/2103510) |
+| Parking Garage Rally Circuit | 20.09.2024 | Action, Indie, Racing | [s.team/a/2737300](https://s.team/a/2737300) |
+| DEVIL BLADE REBOOT | 23.05.2024 | Action, Indie | [s.team/a/2882440](https://s.team/a/2882440) |
+| Minishoot' Adventures | 02.04.2024 | Action, Adventure, Casual, RPG | [s.team/a/1634860](https://s.team/a/1634860) |
+| Talented | 20.12.2024 | Action, Indie | [s.team/a/2435090](https://s.team/a/2435090) |
+| Atrio: The Dark Wild | 10.01.2023 | Adventure, Simulation, Strategy | [s.team/a/1125390](https://s.team/a/1125390) |
+| Beyond Citadel | 02.01.2025 | Action, Indie | [s.team/a/3371240](https://s.team/a/3371240) |
+| Selaco | 31.05.2024 | Action, Adventure, Indie, Early Access | [s.team/a/1592280](https://s.team/a/1592280) |
+| Lycanthorn II - Rain of Beasts | 05.12.2020 | Action, Adventure, Indie | [s.team/a/1546440](https://s.team/a/1546440) |
+| Alisa | 22.10.2021 | Action, Adventure, Indie | [s.team/a/1335530](https://s.team/a/1335530) |
+| COVEN | 24.10.2024 | Action, Adventure, Indie, Early Access | [s.team/a/1785940](https://s.team/a/1785940) |
+| Supernormal | 08.01.2024 | Action, Adventure, Indie | [s.team/a/2532430](https://s.team/a/2532430) |
+| The Last Flame | 09.01.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/1830970](https://s.team/a/1830970) |
+| The Rangers In The South | 09.01.2025 | Action, Indie, RPG | [s.team/a/3074110](https://s.team/a/3074110) |
+| Amenti | 05.01.2025 | Adventure | [s.team/a/3292260](https://s.team/a/3292260) |
+| Dungeons of Aether | 28.02.2023 | Indie, RPG, Strategy | [s.team/a/1668290](https://s.team/a/1668290) |
+| OUTBRK | 28.06.2024 | Action, Adventure, Simulation, Strategy, Early Access | [s.team/a/1107320](https://s.team/a/1107320) |
+| Nunholy | 16.01.2025 | Action | [s.team/a/2854740](https://s.team/a/2854740) |
+| Age of Water | 16.01.2025 | Action, Adventure, Massively Multiplayer | [s.team/a/2695490](https://s.team/a/2695490) |
+| Tyrant's Realm | 16.01.2025 | Action, Indie, RPG | [s.team/a/2259260](https://s.team/a/2259260) |
+| BLADECHIMERA | 15.01.2025 | Action, Indie | [s.team/a/2671230](https://s.team/a/2671230) |
+| MageQuit | 10.10.2019 | Action, Indie, Strategy | [s.team/a/572220](https://s.team/a/572220) |
+| Saleblazers | 29.09.2023 | Action, Adventure, Casual, Indie, RPG, Simulation, Early Access | [s.team/a/1419850](https://s.team/a/1419850) |
+| Divine Dynamo Flamefrit | 14.11.2024 | Action, Adventure | [s.team/a/3068580](https://s.team/a/3068580) |
+| Card-en-Ciel | 23.10.2024 | RPG | [s.team/a/2730540](https://s.team/a/2730540) |
+| Pairs & Perils | 20.01.2025 | Casual, Indie, RPG, Strategy | [s.team/a/3179860](https://s.team/a/3179860) |
+| Settlements Rising | 20.01.2025 | Indie, Simulation, Strategy | [s.team/a/2378910](https://s.team/a/2378910) |
+| Stellar Warfare | 04.08.2021 | Action, Casual, Indie, RPG, Simulation, Strategy, Early Access | [s.team/a/1113030](https://s.team/a/1113030) |
+| From Glory To Goo | 02.04.2024 | Simulation, Strategy, Early Access | [s.team/a/2607060](https://s.team/a/2607060) |
+| DISORDER | 21.01.2025 | Action, Adventure, Indie, RPG | [s.team/a/1332340](https://s.team/a/1332340) |
+| IDUN | 20.01.2025 | Action, Adventure, Indie, Simulation, Strategy | [s.team/a/2186360](https://s.team/a/2186360) |
+| Atlas Fallen: Reign Of Sand | 09.08.2023 | Action, Adventure, RPG | [s.team/a/1230530](https://s.team/a/1230530) |
+| ENDER MAGNOLIA: Bloom in the Mist | 22.01.2025 | Action, RPG | [s.team/a/2725260](https://s.team/a/2725260) |
+| Rally Mechanic Simulator | 22.01.2025 | Casual, Indie, Racing, Simulation, Sports | [s.team/a/1588090](https://s.team/a/1588090) |
+| Mika and The Witch's Mountain | 22.01.2025 | Action, Adventure, Casual, Indie | [s.team/a/1819460](https://s.team/a/1819460) |
+| Airships: Lost Flotilla | 23.01.2025 | Action, Casual, Indie | [s.team/a/2858150](https://s.team/a/2858150) |
+| Paladin's Oath | 02.03.2022 | RPG, Strategy | [s.team/a/1671590](https://s.team/a/1671590) |
+| Templar Battleforce | 21.09.2015 | Action, Indie, RPG, Strategy | [s.team/a/370020](https://s.team/a/370020) |
+| Oasis Mission: Colony Sim | 10.03.2025 | Indie, Strategy | [s.team/a/2658640](https://s.team/a/2658640) |
+| Rusty's Retirement | 26.04.2024 | Casual, Indie, Simulation, Strategy | [s.team/a/2666510](https://s.team/a/2666510) |
+| Infinifactory | 30.06.2015 | Indie, Simulation | [s.team/a/300570](https://s.team/a/300570) |
+| Astro Colony | 02.06.2026 | Action, Adventure, Casual, Indie, Simulation, Strategy | [s.team/a/1614550](https://s.team/a/1614550) |
+| Tower Factory | 07.11.2024 | Action, Indie, Simulation, Strategy, Early Access | [s.team/a/2707490](https://s.team/a/2707490) |
+| Minicology | 25.04.2024 | Adventure, Indie, Simulation | [s.team/a/1471700](https://s.team/a/1471700) |
+| Final Factory | 09.04.2024 | Simulation, Strategy, Early Access | [s.team/a/1383150](https://s.team/a/1383150) |
+| AutoForge | 27.03.2024 | Adventure, Indie, Simulation, Strategy, Early Access | [s.team/a/1960480](https://s.team/a/1960480) |
+| Bat to the Heavens | 09.12.2024 | Action, Adventure, Indie | [s.team/a/3044100](https://s.team/a/3044100) |
+| Let's School | 26.07.2023 | Casual, Indie, Simulation | [s.team/a/1937500](https://s.team/a/1937500) |
+| Uncle Chop's Rocket Shop | 05.12.2024 | Indie, Simulation | [s.team/a/1849790](https://s.team/a/1849790) |
+| Filament | 23.04.2020 | Indie, Strategy | [s.team/a/1137350](https://s.team/a/1137350) |
+| New Cycle | 18.01.2024 | Indie, Simulation, Strategy, Early Access | [s.team/a/2198510](https://s.team/a/2198510) |
+| Battle Realms: Zen Edition | 03.12.2019 | Action, Strategy | [s.team/a/1025600](https://s.team/a/1025600) |
+| Last Group Out | 17.02.2022 | Action, RPG, Strategy | [s.team/a/1843730](https://s.team/a/1843730) |
+| Exogate Initiative | 28.01.2025 | Simulation, Strategy | [s.team/a/1681060](https://s.team/a/1681060) |
+| The Stone of Madness | 28.01.2025 | Adventure, RPG, Strategy | [s.team/a/1309710](https://s.team/a/1309710) |
+| Defender's Quest 2: Mists of Ruin | 30.01.2025 | Indie, RPG, Strategy | [s.team/a/252190](https://s.team/a/252190) |
+| Coridden | 29.01.2025 | Action, Adventure, Indie, RPG | [s.team/a/1656930](https://s.team/a/1656930) |
+| Learning Factory | 27.01.2025 | Indie, Simulation, Strategy | [s.team/a/1150090](https://s.team/a/1150090) |
+| Citizen Sleeper 2: Starward Vector | 31.01.2025 | Adventure, Indie, RPG | [s.team/a/2442460](https://s.team/a/2442460) |
+| FlyKnight Enhanced Edition | 31.01.2025 | Action, Adventure, RPG | [s.team/a/3108510](https://s.team/a/3108510) |
+| Hired 2 Die | 31.01.2025 | Action, Indie | [s.team/a/1729140](https://s.team/a/1729140) |
+| Tiny Kingdom | 30.01.2025 | Casual, Indie, Simulation, Strategy | [s.team/a/2438260](https://s.team/a/2438260) |
+| Eyes of War | 31.01.2025 | Action, Indie, Strategy | [s.team/a/2343930](https://s.team/a/2343930) |
+| RAIDBORN | 03.06.2026 | Action, Adventure, RPG | [s.team/a/1546090](https://s.team/a/1546090) |
+| ReSetna | 30.01.2025 | Action, Adventure, Indie | [s.team/a/2936080](https://s.team/a/2936080) |
+| Reus 2 | 28.05.2024 | Indie, Simulation, Strategy | [s.team/a/1875060](https://s.team/a/1875060) |
+| Rift of the NecroDancer | 05.02.2025 | Action, Indie, RPG | [s.team/a/2073250](https://s.team/a/2073250) |
+| Blood Bar Tycoon | 04.02.2025 | Casual, Indie, Simulation, Strategy | [s.team/a/2776780](https://s.team/a/2776780) |
+| Border Pioneer | 06.02.2025 | Action, Strategy | [s.team/a/2346410](https://s.team/a/2346410) |
+| Big Helmet Heroes | 06.02.2025 | Action, Adventure, Casual, Indie | [s.team/a/2397250](https://s.team/a/2397250) |
+| DEAD LETTER DEPT. | 30.01.2025 | Indie | [s.team/a/1627350](https://s.team/a/1627350) |
+| Rift Wizard 2 | 31.01.2025 | Indie, RPG, Strategy | [s.team/a/2058570](https://s.team/a/2058570) |
+| Keep Driving | 06.02.2025 | Adventure, Casual, Indie, RPG, Simulation | [s.team/a/2756920](https://s.team/a/2756920) |
+| Welcome Back, Commander | 06.02.2025 | Simulation, Strategy | [s.team/a/3015620](https://s.team/a/3015620) |
+| Astral Throne | 07.02.2025 | Indie, RPG, Strategy | [s.team/a/2560500](https://s.team/a/2560500) |
+| dotAGE | 04.10.2023 | Indie, Simulation, Strategy | [s.team/a/638510](https://s.team/a/638510) |
+| КЛЕТЬ | 19.02.2026 | Action, Adventure, Indie | [s.team/a/1699480](https://s.team/a/1699480) |
+| Door Kickers 2: Task Force North | 10.02.2025 | Action, Indie, Simulation, Strategy | [s.team/a/1239080](https://s.team/a/1239080) |
+| Arctic Motel Simulator | 11.02.2025 | Simulation | [s.team/a/3098470](https://s.team/a/3098470) |
+| Dawnfolk | 13.02.2025 | Casual, Strategy | [s.team/a/2308630](https://s.team/a/2308630) |
+| Afterimage | 24.04.2023 | Action, Adventure, Indie | [s.team/a/1701520](https://s.team/a/1701520) |
+| Guns of Fury | 13.02.2025 | Action, Adventure, Indie | [s.team/a/3099000](https://s.team/a/3099000) |
+| Superliminal | 05.11.2020 | Action, Adventure | [s.team/a/1049410](https://s.team/a/1049410) |
+| Star of Providence | 07.06.2017 | Action, Indie | [s.team/a/603960](https://s.team/a/603960) |
+| Everwarder | 06.02.2025 | Strategy | [s.team/a/2307170](https://s.team/a/2307170) |
+| Симулятор Фэнтезийных Карт | 04.09.2024 | Indie, Simulation, Strategy, Early Access | [s.team/a/3035500](https://s.team/a/3035500) |
+| Cabernet | 20.02.2025 | Adventure, Indie, RPG, Simulation | [s.team/a/2401410](https://s.team/a/2401410) |
+| Cinnabunny | 19.02.2025 | Casual, Indie, RPG, Simulation | [s.team/a/2794830](https://s.team/a/2794830) |
+| BrokenLore: LOW | 20.02.2025 | Action, Adventure | [s.team/a/3014520](https://s.team/a/3014520) |
+| SPARTA 2035 | 04.11.2025 | Action, Strategy | [s.team/a/3225010](https://s.team/a/3225010) |
+| Shift'n Slay | 27.02.2025 | RPG, Strategy | [s.team/a/2698460](https://s.team/a/2698460) |
+| Завеса тьмы: Легенда о пяти кольцах | 04.03.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/2536960](https://s.team/a/2536960) |
+| NO-SKIN | 16.02.2025 | Indie, RPG | [s.team/a/3011030](https://s.team/a/3011030) |
+| The Hex | 16.10.2018 | Indie | [s.team/a/510420](https://s.team/a/510420) |
+| Slice & Dice | 20.03.2024 | — | [s.team/a/1775490](https://s.team/a/1775490) |
+| Do No Harm | 06.03.2025 | Simulation | [s.team/a/3138780](https://s.team/a/3138780) |
+| I Am Legion: Stand Survivors | 06.03.2025 | Action, Adventure | [s.team/a/3109580](https://s.team/a/3109580) |
+| Gamma Zero | 07.03.2025 | Action, Indie | [s.team/a/3316750](https://s.team/a/3316750) |
+| Bolide | 07.03.2025 | Casual, Indie, Strategy, Free To Play | [s.team/a/3255510](https://s.team/a/3255510) |
+| Forestygian | 03.03.2025 | Indie, Strategy | [s.team/a/3132780](https://s.team/a/3132780) |
+| That's not my Neighbor | 11.03.2025 | Adventure, Casual, Indie, Simulation | [s.team/a/3431040](https://s.team/a/3431040) |
+| ORDER 13 | 10.03.2025 | Action, Indie, Simulation | [s.team/a/2259310](https://s.team/a/2259310) |
+| Takara Cards | 17.01.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/1932210](https://s.team/a/1932210) |
+| LIFE EFFECT (Retired Version) | 14.02.2025 | Action, Adventure, Indie, Early Access | [s.team/a/2191050](https://s.team/a/2191050) |
+| Reignbreaker | 18.03.2025 | Action, Adventure, Indie, RPG | [s.team/a/2129810](https://s.team/a/2129810) |
+| Dark Deity 2 | 24.03.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/2446600](https://s.team/a/2446600) |
+| AI LIMIT | 27.03.2025 | Action, Adventure, Indie, RPG | [s.team/a/2407270](https://s.team/a/2407270) |
+| The First Berserker: Khazan | 27.03.2025 | Action, Adventure, RPG | [s.team/a/2680010](https://s.team/a/2680010) |
+| Twilight Monk | 26.03.2025 | Action, Adventure, Indie, RPG | [s.team/a/1911940](https://s.team/a/1911940) |
+| TheoTown | 05.06.2019 | Adventure, Casual, Indie, Simulation, Strategy, Free To Play | [s.team/a/1084020](https://s.team/a/1084020) |
+| Haste | 01.04.2025 | Action, Adventure, Indie, Racing | [s.team/a/1796470](https://s.team/a/1796470) |
+| Elroy and the Aliens | 02.04.2025 | Adventure | [s.team/a/1082190](https://s.team/a/1082190) |
+| Koira | 01.04.2025 | Adventure, Casual, Indie | [s.team/a/1626620](https://s.team/a/1626620) |
+| LiDAR Exploration Program | 02.04.2025 | Adventure, Indie | [s.team/a/1882190](https://s.team/a/1882190) |
+| Paper Battlefield | 29.03.2025 | Action, Indie, Massively Multiplayer, Strategy | [s.team/a/3150030](https://s.team/a/3150030) |
+| BLACK WITCHCRAFT | 26.09.2022 | Action, Adventure, Indie | [s.team/a/1557410](https://s.team/a/1557410) |
+| Squirreled Away | 28.03.2025 | Adventure, Casual | [s.team/a/2977620](https://s.team/a/2977620) |
+| Commander Quest | 04.04.2025 | Indie, Simulation, Strategy | [s.team/a/2697930](https://s.team/a/2697930) |
+| Rogue Loops | 04.04.2025 | Action, Adventure, RPG | [s.team/a/3275010](https://s.team/a/3275010) |
+| Gnomes | 04.04.2025 | Casual, Indie, Strategy | [s.team/a/3133060](https://s.team/a/3133060) |
+| ROGUE FLIGHT | 24.10.2024 | Action, Adventure, Indie | [s.team/a/2784620](https://s.team/a/2784620) |
+| The Fool's Apprentice | 14.04.2025 | RPG, Simulation, Strategy | [s.team/a/3334430](https://s.team/a/3334430) |
+| Medieval Blacksmith | 14.04.2025 | Indie, RPG, Simulation | [s.team/a/2732100](https://s.team/a/2732100) |
+| Великие Державы | 11.04.2025 | Strategy | [s.team/a/2819870](https://s.team/a/2819870) |
+| Chains of Freedom | 15.04.2025 | Action, Adventure, Strategy | [s.team/a/2994010](https://s.team/a/2994010) |
+| Pax Augusta | 17.04.2025 | Simulation, Strategy | [s.team/a/1989760](https://s.team/a/1989760) |
+| Sunset Motel | 18.04.2025 | Action, Casual, Simulation | [s.team/a/2616140](https://s.team/a/2616140) |
+| Tempest Rising | 24.04.2025 | Action, Strategy | [s.team/a/1486920](https://s.team/a/1486920) |
+| Synergy | 16.04.2025 | Indie, Simulation, Strategy | [s.team/a/1989070](https://s.team/a/1989070) |
+| Rise of Rebellion～地罰上らば竜の降る～ | 21.04.2025 | Action, Adventure | [s.team/a/1795510](https://s.team/a/1795510) |
+| Clair Obscur: Expedition 33 | 24.04.2025 | Action, RPG | [s.team/a/1903340](https://s.team/a/1903340) |
+| New Arc Line | 26.11.2024 | RPG, Early Access | [s.team/a/2458310](https://s.team/a/2458310) |
+| Replicube | 24.04.2025 | Simulation | [s.team/a/3401490](https://s.team/a/3401490) |
+| Skin Deep | 30.04.2025 | Action, Indie, Simulation | [s.team/a/301280](https://s.team/a/301280) |
+| To Pixelia | 01.05.2025 | Casual, RPG, Simulation | [s.team/a/1954160](https://s.team/a/1954160) |
+| Drop Duchy | 05.05.2025 | Adventure, Indie, Strategy | [s.team/a/2525310](https://s.team/a/2525310) |
+| Revenge of the Savage Planet | 08.05.2025 | Action, Adventure | [s.team/a/2787320](https://s.team/a/2787320) |
+| Deck of Haunts | 07.05.2025 | Indie, Simulation, Strategy | [s.team/a/3179730](https://s.team/a/3179730) |
+| Tower Dominion | 07.05.2025 | Strategy | [s.team/a/3226530](https://s.team/a/3226530) |
+| Approaching Infinity | 29.04.2025 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/551620](https://s.team/a/551620) |
+| Yes, Your Grace 2: Snowfall | 08.05.2025 | Indie, RPG, Simulation, Strategy | [s.team/a/1373090](https://s.team/a/1373090) |
+| Hordes of Hunger | 12.02.2026 | Action, Casual | [s.team/a/2157710](https://s.team/a/2157710) |
+| RailGods of Hysterra | 07.05.2025 | Action, Adventure, Early Access | [s.team/a/3201910](https://s.team/a/3201910) |
+| Darfall | 08.05.2025 | Indie, RPG, Simulation, Strategy | [s.team/a/1961600](https://s.team/a/1961600) |
+| Anoxia Station | 09.05.2025 | Action, Simulation, Strategy | [s.team/a/2924310](https://s.team/a/2924310) |
+| Roman Triumph: Survival City Builder | 16.09.2025 | Indie, Simulation, Strategy | [s.team/a/1864880](https://s.team/a/1864880) |
+| Dino Path Trail | 09.05.2025 | Action, Adventure, Indie | [s.team/a/2481670](https://s.team/a/2481670) |
+| Out Of Hands | 21.04.2025 | Adventure, Indie, Strategy | [s.team/a/1839810](https://s.team/a/1839810) |
+| Cubic Odyssey | 14.05.2025 | Action, Adventure | [s.team/a/3400000](https://s.team/a/3400000) |
+| Jacksmith: Weapons and Warriors | 13.05.2025 | Action, Casual, Indie, Simulation, Strategy | [s.team/a/3580580](https://s.team/a/3580580) |
+| Of Life and Land | 16.05.2025 | Indie, Simulation, Strategy | [s.team/a/1733110](https://s.team/a/1733110) |
+| Crafty Survivors | 16.05.2025 | Action | [s.team/a/2137760](https://s.team/a/2137760) |
+| White Knuckle | 17.04.2025 | Early Access | [s.team/a/3195790](https://s.team/a/3195790) |
+| Villages & Dungeons | 19.05.2025 | — | [s.team/a/3411020](https://s.team/a/3411020) |
+| Desktop Survivors 98 | 20.05.2025 | Action, Casual, Indie | [s.team/a/3339780](https://s.team/a/3339780) |
+| Guild Saga: Vanished Worlds | 10.10.2024 | Adventure, Indie, RPG, Strategy, Early Access | [s.team/a/2184350](https://s.team/a/2184350) |
+| Twilight Wars | 23.05.2025 | Indie, RPG, Strategy | [s.team/a/1396540](https://s.team/a/1396540) |
+| Final Outpost: Полное Издание | 22.05.2025 | Simulation, Strategy | [s.team/a/3066310](https://s.team/a/3066310) |
+| GearCity | 14.01.2022 | Indie, Simulation, Strategy | [s.team/a/285110](https://s.team/a/285110) |
+| 9 Kings | 12.11.2026 | RPG, Strategy | [s.team/a/2784470](https://s.team/a/2784470) |
+| The Book of Aaru | 27.05.2025 | Action, Adventure, RPG | [s.team/a/2092970](https://s.team/a/2092970) |
+| Void War | 02.06.2025 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/2853590](https://s.team/a/2853590) |
+| Aliens: Dark Descent | 19.06.2023 | Action, Strategy | [s.team/a/1150440](https://s.team/a/1150440) |
+| Dragon Is Dead | 06.06.2025 | Action, Indie, RPG | [s.team/a/2803280](https://s.team/a/2803280) |
+| Quern. Вечные мысли | 28.11.2016 | Adventure | [s.team/a/512790](https://s.team/a/512790) |
+| Lost in Random: The Eternal Die | 17.06.2025 | Action, Adventure, RPG | [s.team/a/2564520](https://s.team/a/2564520) |
+| Cast n Chill | 16.06.2025 | Casual, Indie, RPG, Simulation, Sports | [s.team/a/3483740](https://s.team/a/3483740) |
+| Guards II: Chaos in Hell | 19.06.2025 | Adventure, Indie, Strategy | [s.team/a/2958570](https://s.team/a/2958570) |
+| Len's Island | 19.06.2025 | Action, Adventure, Indie, RPG | [s.team/a/1335830](https://s.team/a/1335830) |
+| Teardown | 21.04.2022 | Action, Indie, Racing, Simulation, Strategy | [s.team/a/1167630](https://s.team/a/1167630) |
+| Project Warlock II | 28.05.2025 | Action, Indie | [s.team/a/1640300](https://s.team/a/1640300) |
+| Кайдзен. История одной фабрики | 14.07.2025 | Simulation, Strategy | [s.team/a/2275490](https://s.team/a/2275490) |
+| Striving for Light | 11.07.2025 | Action, Adventure, Casual, Indie, RPG | [s.team/a/1646790](https://s.team/a/1646790) |
+| Block Factory | 11.07.2025 | Casual, Indie, Simulation, Strategy | [s.team/a/2827680](https://s.team/a/2827680) |
+| Last Report | 11.07.2025 | Adventure, Indie | [s.team/a/3209480](https://s.team/a/3209480) |
+| Drill Core | 17.07.2025 | Indie, Strategy | [s.team/a/2821800](https://s.team/a/2821800) |
+| XXX_CYBERRAT_XXX | 20.02.2023 | Indie, Simulation, Strategy | [s.team/a/2132430](https://s.team/a/2132430) |
+| Let Them Trade | 24.07.2025 | Indie, Simulation, Strategy | [s.team/a/1313290](https://s.team/a/1313290) |
+| Dungeons & Jewels | 21.04.2023 | Casual, Indie, RPG, Strategy | [s.team/a/2323980](https://s.team/a/2323980) |
+| Static Dread: The Lighthouse | 06.08.2025 | Action, Adventure, Casual, Indie, Simulation | [s.team/a/3298940](https://s.team/a/3298940) |
+| Tiny Bookshop | 07.08.2025 | Casual, Indie, RPG, Simulation | [s.team/a/2133760](https://s.team/a/2133760) |
+| Warnament | 07.08.2025 | Indie, Simulation, Strategy | [s.team/a/1201700](https://s.team/a/1201700) |
+| Discounty | 21.08.2025 | Casual, RPG, Simulation | [s.team/a/2274620](https://s.team/a/2274620) |
+| Worldwide Rush | 20.08.2025 | Casual, Indie, Simulation, Strategy | [s.team/a/3325500](https://s.team/a/3325500) |
+| Sword of the Sea | 19.08.2025 | Adventure, Indie | [s.team/a/2453160](https://s.team/a/2453160) |
+| Overlooting | 01.09.2025 | Adventure, RPG, Strategy | [s.team/a/3410180](https://s.team/a/3410180) |
+| Otherskin | 02.09.2025 | Action, Adventure | [s.team/a/1622630](https://s.team/a/1622630) |
+| Starless Abyss | 25.04.2025 | Indie, Strategy | [s.team/a/3167970](https://s.team/a/3167970) |
+| Perennial Order | 05.09.2024 | Action, Adventure, RPG | [s.team/a/1411020](https://s.team/a/1411020) |
+| Strange Antiquities | 17.09.2025 | Adventure, Casual, Indie, Simulation | [s.team/a/2885870](https://s.team/a/2885870) |
+| Lord Ambermaze | 17.09.2025 | Action, Adventure, Indie, Strategy | [s.team/a/1811330](https://s.team/a/1811330) |
+| Ale Abbey - Monastery Brewery Tycoon | 17.09.2025 | Casual, Indie, Simulation, Strategy | [s.team/a/2789460](https://s.team/a/2789460) |
+| Deep Rock Galactic: Survivor | 17.09.2025 | Action | [s.team/a/2321470](https://s.team/a/2321470) |
+| No, I'm not a Human | 15.09.2025 | Indie, Simulation | [s.team/a/3180070](https://s.team/a/3180070) |
+| Bloodthief | 22.09.2025 | Action, Indie | [s.team/a/2533600](https://s.team/a/2533600) |
+| Жукосы 2 | 25.09.2025 | Indie, Strategy | [s.team/a/2908500](https://s.team/a/2908500) |
+| AstroPlanet | 05.08.2025 | Adventure, Indie, Simulation, Strategy | [s.team/a/3664250](https://s.team/a/3664250) |
+| Town to City | 26.05.2026 | Indie, Simulation, Strategy | [s.team/a/3115220](https://s.team/a/3115220) |
+| Soviet Survival | 07.08.2025 | Action, Adventure, Early Access | [s.team/a/3603940](https://s.team/a/3603940) |
+| ERA ONE | 06.08.2025 | Action, Simulation, Strategy, Early Access | [s.team/a/2509200](https://s.team/a/2509200) |
+| Colony 37 | 23.09.2025 | Adventure, Indie, Early Access | [s.team/a/3869630](https://s.team/a/3869630) |
+| Hell is Us | 04.09.2025 | Action, Adventure | [s.team/a/1620730](https://s.team/a/1620730) |
+| Eriksholm: The Stolen Dream | 15.07.2025 | Action, Adventure, Strategy | [s.team/a/2377280](https://s.team/a/2377280) |
+| Celestial Empire | 23.09.2025 | Simulation, Strategy, Early Access | [s.team/a/1330430](https://s.team/a/1330430) |
+| Mars First Logistics | 25.09.2025 | Indie, Simulation | [s.team/a/1532200](https://s.team/a/1532200) |
+| Megabonk | 18.09.2025 | Action, Casual, Indie | [s.team/a/3405340](https://s.team/a/3405340) |
+| ENDLESS Legend™ 2 | 17.09.2026 | RPG, Simulation, Strategy | [s.team/a/3407390](https://s.team/a/3407390) |
+| Mage and Monsters II | 08.09.2025 | Strategy | [s.team/a/2481640](https://s.team/a/2481640) |
+| Picayune Dreams | 04.12.2023 | Action | [s.team/a/2088840](https://s.team/a/2088840) |
+| Source of Madness | 11.05.2022 | Action | [s.team/a/1315610](https://s.team/a/1315610) |
+| Eclipsium | 19.09.2025 | Adventure, Indie | [s.team/a/2419670](https://s.team/a/2419670) |
+| CloverPit | 26.09.2025 | Action, Adventure, Indie, Simulation, Sports, Strategy | [s.team/a/3314790](https://s.team/a/3314790) |
+| Severed Steel | 17.09.2021 | Action, Indie | [s.team/a/1227690](https://s.team/a/1227690) |
+| House of Necrosis | 06.10.2025 | RPG | [s.team/a/2005870](https://s.team/a/2005870) |
+| Lost Eidolons: Veil of the Witch | 09.10.2025 | Indie, RPG, Strategy | [s.team/a/2530490](https://s.team/a/2530490) |
+| Brush Burial | 01.12.2023 | Action, Adventure, Indie | [s.team/a/2676540](https://s.team/a/2676540) |
+| BALL x PIT | 15.10.2025 | Action, Indie | [s.team/a/2062430](https://s.team/a/2062430) |
+| Dark Moon | 29.10.2025 | Indie, Simulation, Strategy | [s.team/a/1105330](https://s.team/a/1105330) |
+| Master of Command | 27.10.2025 | Strategy | [s.team/a/2878450](https://s.team/a/2878450) |
+| Ultimate Admiral: Age of Sail | 07.04.2021 | Indie, Simulation, Strategy | [s.team/a/1069650](https://s.team/a/1069650) |
+| Anima Gate of Memories: I&II Remaster | 07.11.2025 | Action, Adventure, Indie, RPG | [s.team/a/3592140](https://s.team/a/3592140) |
+| Verho - Curse of Faces | 10.11.2025 | Adventure, RPG | [s.team/a/3017330](https://s.team/a/3017330) |
+| Voidtrain | 07.11.2025 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/1159690](https://s.team/a/1159690) |
+| Hypogea | 09.11.2025 | Adventure, Indie | [s.team/a/2980260](https://s.team/a/2980260) |
+| Star Birds | 10.09.2025 | Casual, Indie, Simulation, Strategy, Early Access | [s.team/a/2719750](https://s.team/a/2719750) |
+| WolfQuest: Anniversary Edition | 22.07.2025 | Action, RPG, Simulation | [s.team/a/926990](https://s.team/a/926990) |
+| Prehistoric Kingdom | 27.04.2022 | Indie, Simulation, Strategy, Early Access | [s.team/a/666150](https://s.team/a/666150) |
+| Spirit of the North 2 | 08.05.2025 | Adventure, Casual, Indie | [s.team/a/1778840](https://s.team/a/1778840) |
+| The Séance of Blake Manor | 27.10.2025 | Adventure | [s.team/a/1395520](https://s.team/a/1395520) |
+| Wall World 2 | 11.11.2025 | Action, Adventure, Indie, Strategy | [s.team/a/3467710](https://s.team/a/3467710) |
+| Cyber Knights: Flashpoint | 02.06.2025 | Action, Indie, RPG, Strategy | [s.team/a/1021210](https://s.team/a/1021210) |
+| Hobo: Tough Life | 12.04.2021 | Adventure, Indie, RPG, Simulation | [s.team/a/632300](https://s.team/a/632300) |
+| Junji Ito Maniac: An Infinite Gaol | 11.11.2025 | Adventure | [s.team/a/3633250](https://s.team/a/3633250) |
+| Tails of Glimmervale | 25.05.2024 | Action, Adventure, Indie, RPG | [s.team/a/2804610](https://s.team/a/2804610) |
+| Fatal Claw | 26.08.2026 | Action, Adventure, Indie | [s.team/a/2827750](https://s.team/a/2827750) |
+| Forestrike | 17.11.2025 | Action, Indie | [s.team/a/2325920](https://s.team/a/2325920) |
+| Krzyżacy - The Knights of the Cross | 19.07.2023 | Adventure, Indie, RPG | [s.team/a/2092850](https://s.team/a/2092850) |
+| News Tower | 18.11.2025 | Simulation, Strategy | [s.team/a/1649950](https://s.team/a/1649950) |
+| Kingdoms of the Dump | 18.11.2025 | RPG | [s.team/a/2159270](https://s.team/a/2159270) |
+| Noobs Are Coming | 27.11.2025 | Action, Casual, Indie, RPG | [s.team/a/2225960](https://s.team/a/2225960) |
+| Xenopurge | 20.11.2025 | Indie, Simulation, Strategy | [s.team/a/2983410](https://s.team/a/2983410) |
+| Grimshire | 22.07.2025 | Indie, RPG, Simulation, Early Access | [s.team/a/2238470](https://s.team/a/2238470) |
+| Absolum | 09.10.2025 | Action, Adventure, Indie, RPG | [s.team/a/1904480](https://s.team/a/1904480) |
+| Alchemy Factory | 07.09.2026 | Casual, Indie, Simulation, Strategy | [s.team/a/3669570](https://s.team/a/3669570) |
+| Easy Delivery Co. | 18.09.2025 | Casual, Indie, Racing, Simulation | [s.team/a/3293010](https://s.team/a/3293010) |
+| Swordhaven: Iron Conspiracy | 16.12.2025 | Adventure, RPG | [s.team/a/2108180](https://s.team/a/2108180) |
+| Rogue Waters | 30.09.2024 | Action, Adventure, RPG, Strategy | [s.team/a/1691190](https://s.team/a/1691190) |
+| Deadzone: Rogue | 11.08.2025 | Action | [s.team/a/3228590](https://s.team/a/3228590) |
+| Hail to the Rainbow | 27.11.2025 | Action, Adventure, Indie | [s.team/a/1699230](https://s.team/a/1699230) |
+| Kristala | 23.04.2026 | Action, Adventure, Indie, RPG | [s.team/a/1206410](https://s.team/a/1206410) |
+| Eternal Escape: castle of shadows | 11.07.2024 | Adventure, Indie, RPG, Simulation | [s.team/a/3016090](https://s.team/a/3016090) |
+| Pioneers of Pagonia | 11.12.2025 | Simulation, Strategy | [s.team/a/2155180](https://s.team/a/2155180) |
+| R.I.P. – Страховка Перерождений | 15.09.2026 | Action, Adventure, Casual | [s.team/a/3985950](https://s.team/a/3985950) |
+| Jotunnslayer: Hordes of Hel | 03.09.2025 | Action, Indie, RPG | [s.team/a/2820820](https://s.team/a/2820820) |
+| Spark in the Dark | 07.04.2026 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/1315180](https://s.team/a/1315180) |
+| AETHUS | 06.03.2026 | Adventure, Casual, Indie, Simulation, Strategy | [s.team/a/2541530](https://s.team/a/2541530) |
+| Fall of an Empire | 03.03.2026 | RPG, Simulation, Strategy | [s.team/a/1830290](https://s.team/a/1830290) |
+| Strategos | 20.01.2026 | Simulation, Strategy, Early Access | [s.team/a/3064810](https://s.team/a/3064810) |
+| Throne of Shards | 30.06.2026 | Strategy | [s.team/a/4540810](https://s.team/a/4540810) |
+| Undernauts: Labyrinth of Yomi | 04.11.2021 | RPG | [s.team/a/1570510](https://s.team/a/1570510) |
+| Age of Reforging: The Freelands | 28.04.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/1161830](https://s.team/a/1161830) |
+| Lessaria: Fantasy Kingdom Sim | 20.10.2025 | Indie, RPG, Simulation, Strategy | [s.team/a/2461280](https://s.team/a/2461280) |
+| Erannorth Renaissance | 06.10.2025 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/2657930](https://s.team/a/2657930) |
+| Elemental: Reforged | 17.03.2026 | RPG, Strategy | [s.team/a/3796960](https://s.team/a/3796960) |
+| GYLT | 06.07.2023 | Action, Adventure | [s.team/a/2206210](https://s.team/a/2206210) |
+| MOTORSLICE | 05.05.2026 | Action, Adventure, Indie | [s.team/a/2830030](https://s.team/a/2830030) |
+| 神陨之地 | 14.05.2026 | Action, Adventure, Indie, RPG | [s.team/a/3418990](https://s.team/a/3418990) |
+| Dwarf Eats Mountain | 18.05.2026 | Casual, Indie, Simulation, Strategy | [s.team/a/4078200](https://s.team/a/4078200) |
+| Rune Dice | 19.05.2026 | Action, Adventure, Casual, Indie, RPG, Simulation, Sports, Strategy | [s.team/a/3542380](https://s.team/a/3542380) |
+| Blades of Fire | 14.05.2026 | Action, Adventure | [s.team/a/2091020](https://s.team/a/2091020) |
+| Märchen Forest | 28.01.2021 | Adventure, Indie, RPG | [s.team/a/1507720](https://s.team/a/1507720) |
+| Dawn Apart | 18.11.2026 | Simulation, Strategy | [s.team/a/1866300](https://s.team/a/1866300) |
+| The Last Gas Station | 28.04.2026 | Adventure, Casual, Indie, Simulation | [s.team/a/3690030](https://s.team/a/3690030) |
+| Windrose | 14.04.2026 | Action, Adventure, RPG, Early Access | [s.team/a/3041230](https://s.team/a/3041230) |
+| Pluto | 09.03.2026 | Indie, Strategy | [s.team/a/3057670](https://s.team/a/3057670) |
+| Luna Abyss | 21.05.2026 | Action, Adventure, Indie | [s.team/a/1933000](https://s.team/a/1933000) |
+| Netherworld Covenant | 09.12.2025 | Action, Adventure, Indie, RPG | [s.team/a/2735580](https://s.team/a/2735580) |
+| FEED THE QUEEN | 25.05.2026 | Strategy | [s.team/a/4135750](https://s.team/a/4135750) |
+| Fatekeeper | 02.06.2026 | Action, RPG, Early Access | [s.team/a/2186990](https://s.team/a/2186990) |
+| LOST EMBER | 22.11.2019 | Action, Adventure, Indie | [s.team/a/563840](https://s.team/a/563840) |
+| Witch's Apocalyptic Journey | 04.06.2026 | Indie, RPG, Strategy | [s.team/a/3709430](https://s.team/a/3709430) |
+| Cyclopean: The Great Abyss | 17.07.2025 | Adventure, Indie, RPG | [s.team/a/2958790](https://s.team/a/2958790) |
+| Starminer | 27.05.2026 | Action, Indie, RPG, Simulation, Strategy, Early Access | [s.team/a/1116050](https://s.team/a/1116050) |
+| Cheap Car Repair | 28.05.2026 | Adventure, Indie, Simulation, Strategy | [s.team/a/2904040](https://s.team/a/2904040) |
+| Mina the Hollower | 28.05.2026 | Action, Adventure | [s.team/a/1875580](https://s.team/a/1875580) |
+| You Know The Drill | 04.06.2026 | Casual, Indie, Simulation, Strategy | [s.team/a/3833760](https://s.team/a/3833760) |
+| Tabletop Tavern | 11.06.2026 | Strategy | [s.team/a/3337380](https://s.team/a/3337380) |
+| Solar Expanse - Space Exploration Manager | 09.04.2026 | Indie, Simulation, Strategy, Early Access | [s.team/a/1369700](https://s.team/a/1369700) |
+| CraftCraft: Fantasy Merchant Simulator | 29.05.2025 | Casual, Indie, RPG, Simulation | [s.team/a/2226430](https://s.team/a/2226430) |
+| MOLE | 15.06.2026 | Adventure, Indie, Simulation | [s.team/a/4064510](https://s.team/a/4064510) |
+| Witch Hunt | 03.09.2018 | Action, Adventure, Indie | [s.team/a/661790](https://s.team/a/661790) |
+| Svarog's Dream | 04.12.2023 | Action, Adventure, RPG | [s.team/a/2004640](https://s.team/a/2004640) |
+| Solar Nations 2 | 31.01.2025 | Simulation, Strategy, Early Access | [s.team/a/2275440](https://s.team/a/2275440) |
+| Sunderfolk | 23.04.2025 | RPG, Strategy | [s.team/a/2414270](https://s.team/a/2414270) |
+| Witchfire | 23.09.2024 | Action, Early Access | [s.team/a/3156770](https://s.team/a/3156770) |
+| Orb of Creation | 23.06.2026 | Casual, Indie, Strategy | [s.team/a/1910680](https://s.team/a/1910680) |
+| Bellwright | 23.04.2024 | Action, RPG, Simulation, Strategy, Early Access | [s.team/a/1812450](https://s.team/a/1812450) |
+| Heroes of Might and Magic: Olden Era | 30.04.2026 | RPG, Strategy, Early Access | [s.team/a/3105440](https://s.team/a/3105440) |
+| Backrooms: Escape Together | 18.10.2022 | Action, Adventure, Casual, Indie, Early Access | [s.team/a/2141730](https://s.team/a/2141730) |
+| ROUTINE | 04.12.2025 | Action, Adventure, Indie | [s.team/a/606160](https://s.team/a/606160) |
+| Aether & Iron | 30.03.2026 | Adventure, Casual, Indie, RPG, Strategy | [s.team/a/1836560](https://s.team/a/1836560) |
+| Junkster | 16.06.2026 | Action, Adventure, Indie | [s.team/a/1675860](https://s.team/a/1675860) |
+| Come in | 10.06.2026 | Indie | [s.team/a/4701370](https://s.team/a/4701370) |
+| Aethermancer | 23.09.2025 | Adventure, Indie, RPG, Strategy, Early Access | [s.team/a/2288470](https://s.team/a/2288470) |
+| Cat Mail Co. | 09.07.2026 | Indie, Simulation | [s.team/a/4380490](https://s.team/a/4380490) |
+| Angels Fall First | 11.07.2026 | Action, Indie, Simulation | [s.team/a/367270](https://s.team/a/367270) |
+| Moonlight Peaks | 06.07.2026 | Casual, Indie, RPG, Simulation | [s.team/a/2209900](https://s.team/a/2209900) |
+| Cosmodrill | 06.07.2026 | Action, Adventure, Indie | [s.team/a/3722660](https://s.team/a/3722660) |
+| Nuclear Epoch | 25.06.2026 | Adventure, Casual, Indie | [s.team/a/4049910](https://s.team/a/4049910) |
+| Machinefall | 10.07.2026 | Strategy | [s.team/a/3213120](https://s.team/a/3213120) |
+| ENTITY: THE BLACK DAY | 08.01.2026 | Action, Adventure | [s.team/a/2517220](https://s.team/a/2517220) |
+| Dead Weight | 16.07.2026 | Adventure, Indie, RPG, Strategy | [s.team/a/2646720](https://s.team/a/2646720) |
+| Рюкзак-Подземелье | 14.07.2026 | Indie, RPG, Strategy | [s.team/a/4478640](https://s.team/a/4478640) |
+| OneBit Adventure | 19.08.2022 | Adventure, Casual, Indie, RPG, Strategy, Free To Play | [s.team/a/1688320](https://s.team/a/1688320) |
+| LONESTAR | 03.04.2025 | Adventure, Indie, RPG, Strategy | [s.team/a/2056210](https://s.team/a/2056210) |
+| Shift At Midnight | 22.07.2026 | Indie, Simulation | [s.team/a/3722330](https://s.team/a/3722330) |
+| Crisol: Theater of Idols | 10.02.2026 | Action, Adventure | [s.team/a/1790930](https://s.team/a/1790930) |
+| Reap and Rush | 21.07.2026 | Action, Adventure, Indie, RPG | [s.team/a/3116700](https://s.team/a/3116700) |
+| My Memory of Us | 09.10.2018 | Action, Adventure | [s.team/a/651500](https://s.team/a/651500) |
+| The Temple of Elemental Evil | 10.12.2025 | RPG | [s.team/a/3843520](https://s.team/a/3843520) |
+| Corsair Cove | 31.07.2026 | Simulation, Strategy | [s.team/a/1368140](https://s.team/a/1368140) |
+| Sephiria | 31.07.2026 | Action, Adventure, Indie, RPG | [s.team/a/2436940](https://s.team/a/2436940) |
+| Kusan: City of Wolves | 30.07.2026 | Action, Indie | [s.team/a/1714510](https://s.team/a/1714510) |
+| Total Chaos | 20.11.2025 | Action, Adventure, Indie | [s.team/a/2208350](https://s.team/a/2208350) |
+| Beast of Reincarnation | 03.08.2026 | Action, Adventure, RPG | [s.team/a/2001760](https://s.team/a/2001760) |
+| Suncraft | 28.07.2026 | Adventure, Casual, Indie, Simulation | [s.team/a/4078110](https://s.team/a/4078110) |
+| Osta | 29.07.2026 | Casual, Indie, Simulation | [s.team/a/3997240](https://s.team/a/3997240) |
+| Ember Seeker | 14.06.2026 | Adventure, Indie | [s.team/a/4160880](https://s.team/a/4160880) |
+| Shards of Order | 28.07.2026 | Adventure, Indie, RPG, Strategy | [s.team/a/3432480](https://s.team/a/3432480) |
+| Forsaken Realms: Vahrin's Call | 27.07.2026 | Action, Adventure, Indie, RPG | [s.team/a/951770](https://s.team/a/951770) |
+| Dinoblade | 23.07.2026 | Action, Indie, RPG | [s.team/a/3440070](https://s.team/a/3440070) |
+| Tormentum II | 23.07.2026 | Adventure, Casual, Indie | [s.team/a/931060](https://s.team/a/931060) |
+| IRON NEST: Heavy Turret Simulator | 06.08.2026 | Action, Indie, Simulation | [s.team/a/2950790](https://s.team/a/2950790) |
+| Concubine | 13.10.2025 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/2426120](https://s.team/a/2426120) |
+| The House of Da Vinci 2 | 28.05.2020 | Adventure, Indie | [s.team/a/1259840](https://s.team/a/1259840) |
+| Akatori | 05.08.2026 | Action, Adventure, Indie | [s.team/a/1442520](https://s.team/a/1442520) |
+| Cleaning Up The Puzzle Gallery | 05.08.2026 | Casual, Indie | [s.team/a/4927490](https://s.team/a/4927490) |
+| Star Haul Tycoon | 06.08.2026 | Casual, Simulation, Strategy | [s.team/a/3568280](https://s.team/a/3568280) |
+| Logic Foundry | 03.08.2026 | Casual, Indie, Simulation | [s.team/a/4931430](https://s.team/a/4931430) |
+| Gargadusa's Tower | 18.02.2026 | Indie, RPG, Simulation, Strategy | [s.team/a/4377370](https://s.team/a/4377370) |
+| Sector Space | 27.11.2025 | Action, Adventure, Indie, RPG, Simulation, Early Access | [s.team/a/3978250](https://s.team/a/3978250) |
+| Dead Grid | 04.02.2026 | RPG, Strategy | [s.team/a/1533680](https://s.team/a/1533680) |
+| Hell Clock | 22.07.2025 | Action, Indie, RPG | [s.team/a/1782460](https://s.team/a/1782460) |
+| Cult of PiN | 10.08.2026 | Action, Indie, Strategy | [s.team/a/3144340](https://s.team/a/3144340) |
+| HELL GALAXY | 12.08.2026 | Action, Indie | [s.team/a/2513490](https://s.team/a/2513490) |
+| Survival Log | 12.08.2026 | Adventure, RPG, Simulation, Strategy | [s.team/a/4164790](https://s.team/a/4164790) |
+| Frozen Ship | 06.08.2026 | Action, Adventure, Strategy, Early Access | [s.team/a/3423990](https://s.team/a/3423990) |
+| Duskfade | 13.08.2026 | Action, Adventure | [s.team/a/2542020](https://s.team/a/2542020) |
+| Security 51 | 12.08.2026 | Adventure, Indie, Simulation | [s.team/a/4246860](https://s.team/a/4246860) |
+| Go Home Annie: An SCP Game | 10.12.2024 | Action, Adventure, Indie | [s.team/a/1939100](https://s.team/a/1939100) |
+| Static Dread: The Submarine | 14.08.2026 | Adventure, Indie, Simulation | [s.team/a/4042160](https://s.team/a/4042160) |
+| Lootbound | 14.08.2026 | Adventure, Casual, Indie, RPG, Strategy | [s.team/a/3091140](https://s.team/a/3091140) |
+| Mortal Shell II | 20.08.2026 | Action, RPG | [s.team/a/2584270](https://s.team/a/2584270) |
+| Crimson Moon | 01.09.2026 | Action, Adventure, RPG | [s.team/a/4317690](https://s.team/a/4317690) |
+| The Lantern of the Laughless Saint | 17.08.2026 | Action, Adventure, RPG, Early Access | [s.team/a/3849000](https://s.team/a/3849000) |
+| Ruins of Dawn | 14.08.2026 | Adventure, Indie, RPG | [s.team/a/4364910](https://s.team/a/4364910) |
+| Ironsand | 20.08.2026 | Action, Adventure | [s.team/a/2454600](https://s.team/a/2454600) |
+| Volkolak: The Will of Gods | 24.08.2026 | Action, Adventure, Indie | [s.team/a/2499040](https://s.team/a/2499040) |
+| Disfigure | 26.07.2023 | Action, Indie | [s.team/a/2083160](https://s.team/a/2083160) |
+| Somber Echoes | 21.01.2025 | Action, Adventure | [s.team/a/1299290](https://s.team/a/1299290) |
+| Подземелье теней | 26.08.2026 | Action, Adventure, RPG | [s.team/a/4423580](https://s.team/a/4423580) |
+| The Blood of Dawnwalker | 02.09.2026 | Action, Adventure, RPG | [s.team/a/3751260](https://s.team/a/3751260) |
+| Veterum | 07.09.2026 | Indie, RPG, Strategy | [s.team/a/1864690](https://s.team/a/1864690) |
+| Effulgence RPG | 10.09.2026 | Adventure, Indie, RPG | [s.team/a/3302080](https://s.team/a/3302080) |
+| Rogue Blight | 03.09.2026 | Action, Indie, RPG | [s.team/a/1890310](https://s.team/a/1890310) |
+| Fracture Point | 04.09.2026 | Action, Adventure, Indie, Simulation | [s.team/a/3560110](https://s.team/a/3560110) |
+| Scavland | 04.09.2026 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/3373500](https://s.team/a/3373500) |
+| Dungeon Settlers | 04.09.2026 | Simulation, Strategy, Early Access | [s.team/a/2798330](https://s.team/a/2798330) |
+| BeaterCore | 09.09.2026 | Indie, Racing | [s.team/a/3711050](https://s.team/a/3711050) |
+| Theropods | 20.08.2026 | Adventure | [s.team/a/1091870](https://s.team/a/1091870) |
+| Welcome to Elderfield | 10.09.2026 | Adventure, Casual, Indie, RPG, Simulation, Strategy | [s.team/a/3195440](https://s.team/a/3195440) |
+| Shroom and Gloom | 10.09.2026 | Adventure, Indie, Early Access | [s.team/a/3271280](https://s.team/a/3271280) |
+| Last Horizon | 18.11.2015 | Action, Indie | [s.team/a/394220](https://s.team/a/394220) |
+| Димрейт | 15.09.2026 | Action, Adventure, RPG, Early Access | [s.team/a/2402680](https://s.team/a/2402680) |
+| RIG Riot | 14.09.2026 | Action | [s.team/a/3180340](https://s.team/a/3180340) |
+| Pathogenic | 16.07.2026 | Action, Indie, RPG, Simulation | [s.team/a/3808690](https://s.team/a/3808690) |
+| Dverghold | 29.07.2026 | RPG, Early Access | [s.team/a/4216280](https://s.team/a/4216280) |
+| Leaf it Alone | 30.10.2025 | Casual, Indie, Simulation | [s.team/a/3981100](https://s.team/a/3981100) |
+| Grey Hack | 14.12.2017 | Indie, Massively Multiplayer, Simulation, Strategy, Early Access | [s.team/a/605230](https://s.team/a/605230) |
+| Apocalypter | 23.09.2026 | Action, Adventure, Indie, Simulation | [s.team/a/4146760](https://s.team/a/4146760) |
+| Normal Golf Game | 21.09.2026 | Simulation, Sports | [s.team/a/3510740](https://s.team/a/3510740) |
+| RetroSpace | 01.10.2026 | Action, Adventure, Indie, RPG, Simulation | [s.team/a/2067820](https://s.team/a/2067820) |
+| Songs of Glimmerwick | 30.09.2026 | Adventure, RPG | [s.team/a/1706510](https://s.team/a/1706510) |
+| Nivalis Nights | 29.09.2026 | Adventure, RPG, Simulation | [s.team/a/1488490](https://s.team/a/1488490) |
+| Graveyard Keeper 2 | 22.09.2026 | Adventure, RPG, Simulation | [s.team/a/4358690](https://s.team/a/4358690) |
+| Omelet You Cook | 08.02.2026 | Action, Casual, Indie, Strategy | [s.team/a/3205380](https://s.team/a/3205380) |
+| DarkRay | 19.07.2026 | Action, Adventure, Indie | [s.team/a/4358430](https://s.team/a/4358430) |
+| Below, Rusted Gods | 29.07.2026 | Adventure, Indie, Simulation | [s.team/a/2895680](https://s.team/a/2895680) |
+| 迷失幻途 Lost In Fantaland | 26.09.2024 | Indie, RPG, Strategy | [s.team/a/1266430](https://s.team/a/1266430) |
+| ZeroSpace | 20.07.2026 | Action, Indie, Massively Multiplayer, RPG, Simulation, Strategy, Early Access | [s.team/a/1605850](https://s.team/a/1605850) |
+| Down with the Ship | 15.05.2026 | Indie, Strategy, Early Access | [s.team/a/3523750](https://s.team/a/3523750) |
+| RACCOIN: Coin Pusher Roguelike | 31.03.2026 | Casual, Indie, Simulation, Strategy | [s.team/a/3784030](https://s.team/a/3784030) |
+| DICEOMANCER | 09.10.2024 | Casual, Indie, Strategy | [s.team/a/2501600](https://s.team/a/2501600) |
+| Dragon Kisser | 19.06.2026 | Action, Casual, Free To Play | [s.team/a/4681880](https://s.team/a/4681880) |
+| Cleared Hot | 20.11.2025 | Action, Indie, Early Access | [s.team/a/1710820](https://s.team/a/1710820) |
+| Hull Rupture | 04.11.2026 | Action, Indie, Strategy | [s.team/a/4358660](https://s.team/a/4358660) |
+| Lightyear Frontier | 04.11.2026 | — | [s.team/a/1677110](https://s.team/a/1677110) |
+| Underkeep | 05.11.2026 | Adventure, Indie, RPG | [s.team/a/2411200](https://s.team/a/2411200) |
+| Casualties: Unknown | 09.11.2026 | Action, Adventure, Simulation | [s.team/a/4576490](https://s.team/a/4576490) |
+| DREADMOOR | 09.11.2026 | Action, Adventure, Indie, RPG, Simulation, Early Access | [s.team/a/3629430](https://s.team/a/3629430) |
+| Hazard Levels | 12.11.2026 | Action, Adventure, Casual, Indie | [s.team/a/1374680](https://s.team/a/1374680) |
+| Well Dweller | 22.09.2026 | Action, Adventure, Indie, RPG | [s.team/a/3699590](https://s.team/a/3699590) |
+| Esoteric Ebb | 03.03.2026 | Indie, RPG | [s.team/a/2057760](https://s.team/a/2057760) |
+| Queen's Domain | 30.10.2026 | Action, Adventure, Indie, RPG | [s.team/a/1799840](https://s.team/a/1799840) |
+| As We Descend | 28.05.2025 | Indie, RPG, Strategy, Early Access | [s.team/a/1769830](https://s.team/a/1769830) |
+| Lumina Veil | 22.06.2026 | Action, Adventure, Free To Play | [s.team/a/2840000](https://s.team/a/2840000) |
+| Душа-приманка (Bait Soul) | 22.09.2026 | Action, Adventure, Casual, Indie | [s.team/a/3484100](https://s.team/a/3484100) |
+| Endacopia | 27.07.2026 | Adventure, Indie | [s.team/a/2684630](https://s.team/a/2684630) |
+| Malignus | 18.11.2026 | Indie, Simulation, Strategy, Early Access | [s.team/a/4672030](https://s.team/a/4672030) |
+| Fell & Sell | 26.08.2026 | Action, RPG, Simulation | [s.team/a/4627110](https://s.team/a/4627110) |
+| Roguefort | 13.10.2026 | RPG, Early Access | [s.team/a/4274730](https://s.team/a/4274730) |
+| DERELIKT | 13.11.2026 | Action, Adventure, Indie | [s.team/a/3810510](https://s.team/a/3810510) |
+| Deadzoned | 02.11.2026 | Adventure, Indie, RPG | [s.team/a/1602620](https://s.team/a/1602620) |
+| Ad Iterum | 03.12.2026 | Action, Adventure, Indie, RPG | [s.team/a/4149030](https://s.team/a/4149030) |
+| Null Hørizøn | 16.06.2026 | Indie, Simulation | [s.team/a/4356100](https://s.team/a/4356100) |
+| Mirklurk: Every Step Matters | 25.11.2026 | RPG | [s.team/a/3972980](https://s.team/a/3972980) |
+| Lord of Undead | 18.11.2026 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/4018330](https://s.team/a/4018330) |
+| HOPE 01 | 15.09.2026 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/4562940](https://s.team/a/4562940) |
+| Divine Frequency | 26.10.2026 | Action, Adventure, Indie, Early Access | [s.team/a/2548880](https://s.team/a/2548880) |
+| TROLLHEIM: GNOMES | 07.12.2026 | Action, Adventure, Indie, Early Access | [s.team/a/4139890](https://s.team/a/4139890) |
+| Engagement | 12.11.2026 | Action, Indie, RPG, Strategy | [s.team/a/5195200](https://s.team/a/5195200) |
+| Terminus: Zombie Survivors | 19.08.2024 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/1534980](https://s.team/a/1534980) |
+| DYSPLACED | 05.03.2026 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/2430390](https://s.team/a/2430390) |
+| Ювелир Бездны | 09.12.2026 | Indie, RPG, Simulation | [s.team/a/3797790](https://s.team/a/3797790) |
