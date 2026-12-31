@@ -895,3 +895,4 @@
 | Deep Dish Dungeon | 13.10.2026 | Action, Strategy | [s.team/a/2871520](https://s.team/a/2871520) |
 | Penkura | 19.12.2018 | Adventure, Indie, Simulation, Strategy, Early Access | [s.team/a/739720](https://s.team/a/739720) |
 | Citystate Metropolis | 10.12.2026 | Casual, Indie, Simulation, Strategy, Free To Play, Early Access | [s.team/a/2828020](https://s.team/a/2828020) |
+| Project Silverfish | 25.06.2025 | Action, Adventure, Indie, Early Access | [s.team/a/2941710](https://s.team/a/2941710) |
