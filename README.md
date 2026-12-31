@@ -892,3 +892,6 @@
 | Terminus: Zombie Survivors | 19.08.2024 | Adventure, Indie, RPG, Simulation, Strategy | [s.team/a/1534980](https://s.team/a/1534980) |
 | DYSPLACED | 05.03.2026 | Action, Adventure, Indie, RPG, Early Access | [s.team/a/2430390](https://s.team/a/2430390) |
 | Ювелир Бездны | 09.12.2026 | Indie, RPG, Simulation | [s.team/a/3797790](https://s.team/a/3797790) |
+| Deep Dish Dungeon | 13.10.2026 | Action, Strategy | [s.team/a/2871520](https://s.team/a/2871520) |
+| Penkura | 19.12.2018 | Adventure, Indie, Simulation, Strategy, Early Access | [s.team/a/739720](https://s.team/a/739720) |
+| Citystate Metropolis | 10.12.2026 | Casual, Indie, Simulation, Strategy, Free To Play, Early Access | [s.team/a/2828020](https://s.team/a/2828020) |
